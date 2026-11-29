@@ -1,85 +1,91 @@
 {
   "ranking": [
     {
+      "name": "Temáticas de Pago",
+      "share": 17,
+      "color": "#0a3d62"
+    },
+    {
       "name": "Antena 3",
-      "share": 13,
+      "share": 10.5,
       "color": "#3ecf8e"
     },
     {
       "name": "La 1",
-      "share": 12.5,
+      "share": 10,
       "color": "#00a8e8"
     },
     {
-      "name": "Temáticas de Pago",
-      "share": 10.8,
-      "color": "#0a3d62"
-    },
-    {
       "name": "Telecinco",
-      "share": 9,
+      "share": 7.1,
       "color": "#39a935"
     },
     {
       "name": "Autonómicas (FORTA)",
-      "share": 8,
+      "share": 6.8,
       "color": "#e51c23"
     },
     {
-      "name": "Cuatro",
-      "share": 6.6,
+      "name": "laSexta",
+      "share": 5.7,
       "color": "#3ecf8e"
     },
     {
-      "name": "laSexta",
-      "share": 5.6,
+      "name": "Cuatro",
+      "share": 5.7,
       "color": "#3ecf8e"
     }
   ],
-  "dataDate": "2026-11-27",
+  "dataDate": null,
   "masVisto": {
-    "prog": "ANTENA 3 NOTICIAS 1",
+    "prog": "ANTENA 3 NOTICIAS 1 FIN DE SEMANA",
     "chan": "Antena3",
-    "time": "14:58",
-    "viewers": 1996000,
-    "share": 23.2
+    "time": "14:59",
+    "viewers": 1808000,
+    "share": 20.9
   },
   "minutoOro": {
-    "time": "21:04",
+    "time": "14:57",
     "chan": "Antena3",
-    "prog": "PASAPALABRA",
-    "viewers": 2391000
+    "prog": "LA RULETA DE LA SUERTE",
+    "viewers": 1943000
   },
   "prime": [
     {
-      "chan": "Telecinco",
-      "prog": "FIRST DATES",
-      "share": 9.3,
-      "viewers": 10.080003
+      "chan": "Antena3",
+      "prog": "LA RULETA DE LA SUERTE NOCHE",
+      "share": 10.9,
+      "viewers": 10.700002
     },
     {
       "chan": "Telecinco",
-      "prog": "¡DE VIERNES!",
-      "share": 13.5,
-      "viewers": 8.780006
-    },
-    {
-      "chan": "La2",
-      "prog": "CIFRAS Y LETRAS",
-      "share": 4.8,
-      "viewers": 5.310008
+      "prog": "CINE 5 ESTRELLAS <THE EQUALIZER 2>",
+      "share": 9.5,
+      "viewers": 8.660004
     },
     {
       "chan": "La Sexta",
       "prog": "LASEXTA _XPLICA/.",
-      "share": 4.9,
-      "viewers": 0.396
+      "share": 6.9,
+      "viewers": 5.830006
+    },
+    {
+      "chan": "Antena3",
+      "prog": "LA RULETA DE LA SUERTE NOCHE",
+      "share": 9,
+      "viewers": 5.310008
+    },
+    {
+      "chan": "Cuatro",
+      "prog": "EL BLOCKBUSTER <MORBIUS>",
+      "share": 4.3,
+      "viewers": 41.60001
     }
   ],
-  "consumoMin": 157,
+  "consumoMin": 156,
   "espectadoresTotales": {
-    "viewers": 26491000,
-    "percent": 55.7
+    "viewers": 26533000,
+    "percent": 55.8
   },
-  "updatedAt": "2026-11-29T08:37:00.734Z"
+  "updatedAt": "2026-11-29T17:40:10.211Z"
 }

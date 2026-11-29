@@ -1,62 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "ranking": [
-      {
-        "name": "Temáticas de Pago",
-        "share": 10,
-        "color": "#0a3d62"
-      }
-    ],
-    "masVisto": {
-      "prog": "ANTENA 3 NOTICIAS 2",
-      "chan": "Antena3",
-      "time": "21:04",
-      "viewers": 2315000,
-      "share": 19.3
-    },
-    "minutoOro": {
-      "time": "21:03",
-      "chan": "Antena3",
-      "prog": "PASAPALABRA",
-      "viewers": 2652000
-    },
-    "prime": [
-      {
-        "chan": "Antena3",
-        "prog": "EL HORMIGUERO <MELODY>",
-        "share": 14.8,
-        "viewers": 17.380002
-      },
-      {
-        "chan": "Cuatro",
-        "prog": "HORIZONTE",
-        "share": 15.6,
-        "viewers": 10.520004
-      },
-      {
-        "chan": "Telecinco",
-        "prog": "SUPERVIVIENTES ALL STARS",
-        "share": 16.9,
-        "viewers": 9.120006
-      },
-      {
-        "chan": "La1",
-        "prog": "MALAS LENGUAS NOCHE",
-        "share": 8.4,
-        "viewers": 7.030008
-      },
-      {
-        "chan": "La2",
-        "prog": "D.REG(CIFRAS Y LETRAS)",
-        "share": 4.4,
-        "viewers": 54.20001
-      }
-    ],
-    "consumoMin": 161,
-    "espectadoresTotales": null
-  },
-  {
     "date": "2026-10-30",
     "ranking": [
       {
@@ -2551,6 +2494,96 @@
     "espectadoresTotales": {
       "viewers": 26491000,
       "percent": 55.7
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "ranking": [
+      {
+        "name": "Temáticas de Pago",
+        "share": 17,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "Antena 3",
+        "share": 10.5,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 1",
+        "share": 10,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Telecinco",
+        "share": 7.1,
+        "color": "#39a935"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 6.8,
+        "color": "#e51c23"
+      },
+      {
+        "name": "laSexta",
+        "share": 5.7,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "Cuatro",
+        "share": 5.7,
+        "color": "#3ecf8e"
+      }
+    ],
+    "masVisto": {
+      "prog": "ANTENA 3 NOTICIAS 1 FIN DE SEMANA",
+      "chan": "Antena3",
+      "time": "14:59",
+      "viewers": 1808000,
+      "share": 20.9
+    },
+    "minutoOro": {
+      "time": "14:57",
+      "chan": "Antena3",
+      "prog": "LA RULETA DE LA SUERTE",
+      "viewers": 1943000
+    },
+    "prime": [
+      {
+        "chan": "Antena3",
+        "prog": "LA RULETA DE LA SUERTE NOCHE",
+        "share": 10.9,
+        "viewers": 10.700002
+      },
+      {
+        "chan": "Telecinco",
+        "prog": "CINE 5 ESTRELLAS <THE EQUALIZER 2>",
+        "share": 9.5,
+        "viewers": 8.660004
+      },
+      {
+        "chan": "La Sexta",
+        "prog": "LASEXTA _XPLICA/.",
+        "share": 6.9,
+        "viewers": 5.830006
+      },
+      {
+        "chan": "Antena3",
+        "prog": "LA RULETA DE LA SUERTE NOCHE",
+        "share": 9,
+        "viewers": 5.310008
+      },
+      {
+        "chan": "Cuatro",
+        "prog": "EL BLOCKBUSTER <MORBIUS>",
+        "share": 4.3,
+        "viewers": 41.60001
+      }
+    ],
+    "consumoMin": 156,
+    "espectadoresTotales": {
+      "viewers": 26533000,
+      "percent": 55.8
     }
   }
 ]

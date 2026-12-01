@@ -2,67 +2,90 @@
   "ranking": [
     {
       "name": "Antena 3",
-      "share": 13.6,
+      "share": 14.6,
       "color": "#3ecf8e"
-    },
-    {
-      "name": "Temáticas de Pago",
-      "share": 13.6,
-      "color": "#0a3d62"
     },
     {
       "name": "La 1",
-      "share": 10.6,
+      "share": 13.2,
       "color": "#00a8e8"
     },
     {
-      "name": "Autonómicas (FORTA)",
-      "share": 8.5,
-      "color": "#e51c23"
-    },
-    {
-      "name": "laSexta",
-      "share": 7.8,
-      "color": "#3ecf8e"
-    },
-    {
-      "name": "Telecinco",
-      "share": 6.1,
-      "color": "#39a935"
+      "name": "Temáticas de Pago",
+      "share": 9.6,
+      "color": "#0a3d62"
     },
     {
       "name": "Cuatro",
-      "share": 5.5,
+      "share": 9.1,
+      "color": "#3ecf8e"
+    },
+    {
+      "name": "Autonómicas (FORTA)",
+      "share": 8.6,
+      "color": "#e51c23"
+    },
+    {
+      "name": "Telecinco",
+      "share": 8,
+      "color": "#39a935"
+    },
+    {
+      "name": "laSexta",
+      "share": 6.1,
       "color": "#3ecf8e"
     }
   ],
-  "dataDate": "2026-11-29",
+  "dataDate": "2026-11-30",
   "masVisto": {
-    "prog": "ELECCIONES:EL ANALISIS",
+    "prog": "ANTENA 3 NOTICIAS 2",
     "chan": "Antena3",
-    "time": "21:56",
-    "viewers": 2611000,
-    "share": 19.8
+    "time": "21:06",
+    "viewers": 2448000,
+    "share": 19.2
   },
-  "minutoOro": null,
+  "minutoOro": {
+    "time": "21:04",
+    "chan": "Antena3",
+    "prog": "PASAPALABRA",
+    "viewers": 3044000
+  },
   "prime": [
     {
       "chan": "La1",
-      "prog": "RESULTADOS RTVE",
-      "share": 13.2,
-      "viewers": 21.210003
+      "prog": "LA REVUELTA <JOSE IGNACIO LATORRE>",
+      "share": 14.5,
+      "viewers": 18.290002
     },
     {
-      "chan": "24H",
-      "prog": "RESULTADOS RTVE",
-      "share": 4.3,
-      "viewers": 6.930009
+      "chan": "Cuatro",
+      "prog": "HORIZONTE",
+      "share": 13.4,
+      "viewers": 17.270004
+    },
+    {
+      "chan": "La Sexta",
+      "prog": "EL INTERMEDIO",
+      "share": 7.8,
+      "viewers": 10.260006
+    },
+    {
+      "chan": "Telecinco",
+      "prog": "FIRST DATES",
+      "share": 6.9,
+      "viewers": 8.810008
+    },
+    {
+      "chan": "La2",
+      "prog": "CIFRAS Y LETRAS",
+      "share": 3.5,
+      "viewers": 47.80001
     }
   ],
-  "consumoMin": 202,
+  "consumoMin": 172,
   "espectadoresTotales": {
-    "viewers": 30556000,
-    "percent": 64.2
+    "viewers": 27925000,
+    "percent": 58.7
   },
-  "updatedAt": "2026-11-30T21:13:15.137Z"
+  "updatedAt": "2026-12-01T10:40:41.186Z"
 }

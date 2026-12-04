@@ -2479,89 +2479,83 @@
     "ranking": [
       {
         "name": "Antena 3",
-        "share": 14.4,
+        "share": 14.1,
         "color": "#3ecf8e"
       },
       {
-        "name": "Temáticas de Pago",
-        "share": 13.4,
-        "color": "#0a3d62"
-      },
-      {
         "name": "La 1",
-        "share": 10.9,
+        "share": 12.1,
         "color": "#00a8e8"
       },
       {
-        "name": "Telecinco",
-        "share": 8.6,
-        "color": "#39a935"
+        "name": "Temáticas de Pago",
+        "share": 10,
+        "color": "#0a3d62"
       },
       {
         "name": "Autonómicas (FORTA)",
-        "share": 8.6,
+        "share": 9.1,
         "color": "#e51c23"
       },
       {
+        "name": "Telecinco",
+        "share": 8.9,
+        "color": "#39a935"
+      },
+      {
         "name": "Cuatro",
-        "share": 7.8,
+        "share": 8.3,
         "color": "#3ecf8e"
       },
       {
         "name": "laSexta",
-        "share": 5.8,
+        "share": 5.5,
         "color": "#3ecf8e"
       }
     ],
     "masVisto": {
-      "prog": "ANTENA 3 NOTICIAS 2",
+      "prog": "ANTENA 3 NOTICIAS 1",
       "chan": "Antena3",
-      "time": "21:05",
-      "viewers": 2356000,
-      "share": 18.7
+      "time": "14:58",
+      "viewers": 2190000,
+      "share": 24.2
     },
     "minutoOro": {
       "time": "21:04",
       "chan": "Antena3",
       "prog": "PASAPALABRA",
-      "viewers": 2711000
+      "viewers": 2601000
     },
     "prime": [
       {
         "chan": "Antena3",
-        "prog": "EL HORMIGUERO <ISABEL DIAZ AYUSO>",
-        "share": 17.3,
-        "viewers": 22.460002
+        "prog": "EL HORMIGUERO <MARC MARQUEZ>",
+        "share": 16.5,
+        "viewers": 19.970002
       },
       {
-        "chan": "La1",
-        "prog": "LA REVUELTA <KARLA & GABRIELA>",
-        "share": 9.9,
-        "viewers": 12.650004
+        "chan": "Cuatro",
+        "prog": "HORIZONTE",
+        "share": 13.6,
+        "viewers": 10.200005
+      },
+      {
+        "chan": "Telecinco",
+        "prog": "GH VIP",
+        "share": 13.8,
+        "viewers": 7.700008
       },
       {
         "chan": "Antena3",
-        "prog": "ENTREVISTA <EMILIANO GARCIA-PAGE>",
-        "share": 15.4,
-        "viewers": 11.440006
-      },
-      {
-        "chan": "La Sexta",
-        "prog": "EL INTERMEDIO",
-        "share": 6.4,
-        "viewers": 8.400009
-      },
-      {
-        "chan": "La1",
-        "prog": "DIME QUIEN SOY",
-        "share": 8.4,
-        "viewers": 0.625
+        "prog": "ENTRE TIERRAS",
+        "share": 8.1,
+        "viewers": 58.40001
       }
     ],
-    "consumoMin": 167,
+    "consumoMin": 162,
     "espectadoresTotales": {
-      "viewers": 27912000,
-      "percent": 58.7
+      "viewers": 27048000,
+      "percent": 56.9
     }
   }
 ]

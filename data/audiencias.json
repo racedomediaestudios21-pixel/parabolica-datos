@@ -1,91 +1,80 @@
 {
   "ranking": [
     {
-      "name": "Antena 3",
-      "share": 12.5,
-      "color": "#3ecf8e"
-    },
-    {
       "name": "Temáticas de Pago",
-      "share": 11.6,
+      "share": 17.1,
       "color": "#0a3d62"
     },
     {
+      "name": "Antena 3",
+      "share": 11.4,
+      "color": "#3ecf8e"
+    },
+    {
       "name": "La 1",
-      "share": 10.9,
+      "share": 10.2,
       "color": "#00a8e8"
     },
     {
-      "name": "Telecinco",
-      "share": 9.5,
-      "color": "#39a935"
-    },
-    {
       "name": "Autonómicas (FORTA)",
-      "share": 9.2,
+      "share": 7.8,
       "color": "#e51c23"
     },
     {
+      "name": "Telecinco",
+      "share": 7,
+      "color": "#39a935"
+    },
+    {
       "name": "Cuatro",
-      "share": 6.5,
+      "share": 5.8,
       "color": "#3ecf8e"
     },
     {
       "name": "laSexta",
-      "share": 5.7,
+      "share": 5.1,
       "color": "#3ecf8e"
     }
   ],
-  "dataDate": "2026-12-04",
+  "dataDate": null,
   "masVisto": {
-    "prog": "ANTENA 3 NOTICIAS 1",
+    "prog": "ANTENA 3 NOTICIAS 1 FIN DE SEMANA",
     "chan": "Antena3",
-    "time": "14:58",
-    "viewers": 1948000,
-    "share": 23.1
+    "time": "14:59",
+    "viewers": 1901000,
+    "share": 23.3
   },
-  "minutoOro": {
-    "time": "21:04",
-    "chan": "Antena3",
-    "prog": "PASAPALABRA",
-    "viewers": 2360000
-  },
+  "minutoOro": null,
   "prime": [
     {
-      "chan": "Cuatro",
-      "prog": "HORIZONTE",
-      "share": 8.9,
-      "viewers": 9.520002
+      "chan": "Antena3",
+      "prog": "JUEGO DE PELOTAS",
+      "share": 11.5,
+      "viewers": 11.010002
     },
     {
       "chan": "Telecinco",
-      "prog": "¡DE VIERNES!",
-      "share": 14.2,
-      "viewers": 8.880004
+      "prog": "CINE 5 ESTRELLAS <THE EQUALIZER 3>",
+      "share": 8.8,
+      "viewers": 8.080005
     },
     {
       "chan": "La1",
-      "prog": "EL AÑO EN QUE NACISTE <JUDIT MASCO-JORGE SANZ>",
-      "share": 7.7,
-      "viewers": 8.240006
+      "prog": "MALAS LENGUAS NOCHE",
+      "share": 9.7,
+      "viewers": 6.380007
     },
     {
       "chan": "La Sexta",
-      "prog": "EQUIPO DE INVESTIGACION <EL MISTERIO DE LOS 99 CENTIMOS>",
-      "share": 6.1,
-      "viewers": 6.240009
-    },
-    {
-      "chan": "Cuatro",
-      "prog": "EL BLOCKBUSTER <JUEGO DE ESPIAS:LA CIUDAD ETERNA>",
-      "share": 5.8,
-      "viewers": 0.428
+      "prog": "LASEXTA _XPLICA/.",
+      "share": 5.4,
+      "viewers": 3.660009
     }
   ],
-  "consumoMin": 150,
+  "consumoMin": 153,
   "espectadoresTotales": {
-    "viewers": 26175000,
-    "percent": 55
+    "viewers": 25305000,
+    "percent": 53.2
   },
-  "updatedAt": "2026-12-06T23:13:05.492Z"
+  "updatedAt": "2026-12-07T07:49:06.726Z"
 }

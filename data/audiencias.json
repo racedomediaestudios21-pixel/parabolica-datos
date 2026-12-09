@@ -2,90 +2,76 @@
   "ranking": [
     {
       "name": "Temáticas de Pago",
-      "share": 17.5,
+      "share": 16,
       "color": "#0a3d62"
     },
     {
-      "name": "Antena 3",
-      "share": 10.7,
-      "color": "#3ecf8e"
-    },
-    {
       "name": "La 1",
-      "share": 10.5,
+      "share": 10.7,
       "color": "#00a8e8"
     },
     {
+      "name": "Antena 3",
+      "share": 10.6,
+      "color": "#3ecf8e"
+    },
+    {
       "name": "Autonómicas (FORTA)",
-      "share": 7.5,
+      "share": 8.3,
       "color": "#e51c23"
     },
     {
+      "name": "Cuatro",
+      "share": 7.1,
+      "color": "#3ecf8e"
+    },
+    {
       "name": "Telecinco",
-      "share": 7.2,
+      "share": 6.9,
       "color": "#39a935"
     },
     {
-      "name": "Cuatro",
-      "share": 6.4,
-      "color": "#3ecf8e"
-    },
-    {
-      "name": "laSexta",
-      "share": 4.4,
-      "color": "#3ecf8e"
+      "name": "La 2",
+      "share": 3.3,
+      "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-06",
-  "masVisto": {
-    "prog": "ANTENA 3 NOTICIAS 1 FIN DE SEMANA",
-    "chan": "Antena3",
-    "time": "14:59",
-    "viewers": 1780000,
-    "share": 20.2
-  },
-  "minutoOro": {
-    "time": "14:57",
-    "chan": "Antena3",
-    "prog": "LA RULETA DE LA SUERTE",
-    "viewers": 1907000
-  },
+  "dataDate": "2026-12-08",
+  "masVisto": null,
+  "minutoOro": null,
   "prime": [
     {
+      "chan": "Antena3",
+      "prog": "EL HORMIGUERO <BEGOÑA VARGAS>",
+      "share": 9.7,
+      "viewers": 12.160002
+    },
+    {
       "chan": "La1",
-      "prog": "PELICULA DE LA SEMANA <LA MEMORIA DE UN ASESINO>",
-      "share": 10,
-      "viewers": 10.040002
+      "prog": "LA REVUELTA <ADRIANA TORREBEJANO-CARLOS CASTILLO>",
+      "share": 9.1,
+      "viewers": 11.140004
+    },
+    {
+      "chan": "Telecinco",
+      "prog": "FIRST DATES",
+      "share": 7.5,
+      "viewers": 9.260006
+    },
+    {
+      "chan": "Antena3",
+      "prog": "EN TIERRA LEJANA",
+      "share": 12,
+      "viewers": 8.570008
     },
     {
       "chan": "Cuatro",
-      "prog": "CUARTO MILENIO",
-      "share": 5.8,
-      "viewers": 5.850005
-    },
-    {
-      "chan": "La2",
-      "prog": "ROCIO DURCAL.LA RANCHERA INESPERADA",
-      "share": 3.5,
-      "viewers": 3.830007
-    },
-    {
-      "chan": "La Sexta",
-      "prog": "CINE <SIDOSA>",
-      "share": 3.4,
-      "viewers": 3.640009
-    },
-    {
-      "chan": "TV3",
-      "prog": "TELENOTICIES VESPRE",
-      "share": 21.3,
-      "viewers": 0.349
+      "prog": "CODIGO 10",
+      "share": 11.3,
+      "viewers": 65.50001
     }
   ],
-  "consumoMin": 165,
-  "espectadoresTotales": {
-    "viewers": 25301000,
-    "percent": 53.2
-  },
-  "updatedAt": "2026-12-09T05:32:12.070Z"
+  "consumoMin": null,
+  "espectadoresTotales": null,
+  "updatedAt": "2026-12-09T20:35:51.541Z"
 }

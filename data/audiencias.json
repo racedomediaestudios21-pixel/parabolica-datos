@@ -2,76 +2,70 @@
   "ranking": [
     {
       "name": "Temáticas de Pago",
-      "share": 16,
+      "share": 13.1,
       "color": "#0a3d62"
     },
     {
+      "name": "Antena 3",
+      "share": 12.9,
+      "color": "#3ecf8e"
+    },
+    {
       "name": "La 1",
-      "share": 10.7,
+      "share": 11.9,
       "color": "#00a8e8"
     },
     {
-      "name": "Antena 3",
-      "share": 10.6,
-      "color": "#3ecf8e"
-    },
-    {
       "name": "Autonómicas (FORTA)",
-      "share": 8.3,
+      "share": 9.2,
       "color": "#e51c23"
     },
     {
-      "name": "Cuatro",
-      "share": 7.1,
-      "color": "#3ecf8e"
-    },
-    {
       "name": "Telecinco",
-      "share": 6.9,
+      "share": 8,
       "color": "#39a935"
     },
     {
+      "name": "Cuatro",
+      "share": 7.2,
+      "color": "#3ecf8e"
+    },
+    {
       "name": "La 2",
-      "share": 3.3,
+      "share": 3.2,
       "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-08",
+  "dataDate": null,
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
       "chan": "Antena3",
-      "prog": "EL HORMIGUERO <BEGOÑA VARGAS>",
-      "share": 9.7,
-      "viewers": 12.160002
+      "prog": "EL HORMIGUERO <MARIO CASAS Y BLANCA SUAREZ>",
+      "share": 12.7,
+      "viewers": 15.670002
     },
     {
-      "chan": "La1",
-      "prog": "LA REVUELTA <ADRIANA TORREBEJANO-CARLOS CASTILLO>",
-      "share": 9.1,
-      "viewers": 11.140004
+      "chan": "Cuatro",
+      "prog": "HORIZONTE",
+      "share": 10.5,
+      "viewers": 9.390006
     },
     {
       "chan": "Telecinco",
       "prog": "FIRST DATES",
-      "share": 7.5,
-      "viewers": 9.260006
+      "share": 6.5,
+      "viewers": 7.980008
     },
     {
-      "chan": "Antena3",
-      "prog": "EN TIERRA LEJANA",
-      "share": 12,
-      "viewers": 8.570008
-    },
-    {
-      "chan": "Cuatro",
-      "prog": "CODIGO 10",
-      "share": 11.3,
-      "viewers": 65.50001
+      "chan": "Telecinco",
+      "prog": "MARUSIA VIENTOS DE HONOR",
+      "share": 8.2,
+      "viewers": 62.00001
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-09T20:35:51.541Z"
+  "updatedAt": "2026-12-10T09:23:51.121Z"
 }

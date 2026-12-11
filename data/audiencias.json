@@ -1,71 +1,71 @@
 {
   "ranking": [
     {
-      "name": "Temáticas de Pago",
-      "share": 13.1,
-      "color": "#0a3d62"
-    },
-    {
       "name": "Antena 3",
-      "share": 12.9,
+      "share": 13.4,
       "color": "#3ecf8e"
     },
     {
       "name": "La 1",
-      "share": 11.9,
+      "share": 12,
       "color": "#00a8e8"
     },
     {
+      "name": "Temáticas de Pago",
+      "share": 10.8,
+      "color": "#0a3d62"
+    },
+    {
       "name": "Autonómicas (FORTA)",
-      "share": 9.2,
+      "share": 8.7,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 8,
+      "share": 8.7,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 7.2,
+      "share": 7.7,
       "color": "#3ecf8e"
     },
     {
       "name": "La 2",
-      "share": 3.2,
+      "share": 3.1,
       "color": "#ff7a00"
     }
   ],
-  "dataDate": null,
+  "dataDate": "2026-12-10",
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
       "chan": "Antena3",
-      "prog": "EL HORMIGUERO <MARIO CASAS Y BLANCA SUAREZ>",
-      "share": 12.7,
-      "viewers": 15.670002
+      "prog": "EL HORMIGUERO <KARLOS ARGUIÑANO>",
+      "share": 15.2,
+      "viewers": 18.180002
     },
     {
-      "chan": "Cuatro",
-      "prog": "HORIZONTE",
-      "share": 10.5,
-      "viewers": 9.390006
-    },
-    {
-      "chan": "Telecinco",
-      "prog": "FIRST DATES",
-      "share": 6.5,
-      "viewers": 7.980008
+      "chan": "La1",
+      "prog": "EL PERRO ANDALUZ BY MANU SANCHEZ <ANA BELEN-PEPE VIYUELA>",
+      "share": 14,
+      "viewers": 9.570005
     },
     {
       "chan": "Telecinco",
-      "prog": "MARUSIA VIENTOS DE HONOR",
-      "share": 8.2,
-      "viewers": 62.00001
+      "prog": "GH VIP",
+      "share": 12.5,
+      "viewers": 7.050008
+    },
+    {
+      "chan": "La2",
+      "prog": "CIFRAS Y LETRAS",
+      "share": 4.7,
+      "viewers": 57.90001
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-11T03:15:19.041Z"
+  "updatedAt": "2026-12-11T20:41:53.492Z"
 }

@@ -1,54 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "ranking": [
-      {
-        "name": "La 1",
-        "share": 16.8,
-        "color": "#00a8e8"
-      },
-      {
-        "name": "Antena 3",
-        "share": 12.7,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "Temáticas de Pago",
-        "share": 8.7,
-        "color": "#0a3d62"
-      },
-      {
-        "name": "Autonómicas (FORTA)",
-        "share": 8.1,
-        "color": "#e51c23"
-      },
-      {
-        "name": "Telecinco",
-        "share": 7.7,
-        "color": "#39a935"
-      },
-      {
-        "name": "Cuatro",
-        "share": 7.2,
-        "color": "#3ecf8e"
-      }
-    ],
-    "masVisto": {
-      "prog": "la emisión SANTIAGO ABASCAL de LA REVUELTA",
-      "chan": "La1",
-      "time": "22:03",
-      "viewers": 4815000,
-      "share": 33.6
-    },
-    "minutoOro": null,
-    "prime": [],
-    "consumoMin": 179,
-    "espectadoresTotales": {
-      "viewers": 29200000,
-      "percent": 61.4
-    }
-  },
-  {
     "date": "2026-11-10",
     "ranking": [
       {
@@ -2538,6 +2489,82 @@
         "prog": "CIFRAS Y LETRAS",
         "share": 4.7,
         "viewers": 57.90001
+      }
+    ],
+    "consumoMin": null,
+    "espectadoresTotales": null
+  },
+  {
+    "date": "2026-12-11",
+    "ranking": [
+      {
+        "name": "Antena 3",
+        "share": 12.6,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 1",
+        "share": 12.2,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Temáticas de Pago",
+        "share": 11.7,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "Telecinco",
+        "share": 9.1,
+        "color": "#39a935"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 8.9,
+        "color": "#e51c23"
+      },
+      {
+        "name": "Cuatro",
+        "share": 6.8,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 2",
+        "share": 3.2,
+        "color": "#ff7a00"
+      }
+    ],
+    "masVisto": null,
+    "minutoOro": null,
+    "prime": [
+      {
+        "chan": "Telecinco",
+        "prog": "FIRST DATES",
+        "share": 8.9,
+        "viewers": 9.640002
+      },
+      {
+        "chan": "La Sexta",
+        "prog": "LASEXTA COLUMNA <WYOMING LO DEJA.AHORA,LES CONTAREMOS LA VERDAD>",
+        "share": 8.3,
+        "viewers": 9.020004
+      },
+      {
+        "chan": "Telecinco",
+        "prog": "¡DE VIERNES!",
+        "share": 13,
+        "viewers": 8.670006
+      },
+      {
+        "chan": "La1",
+        "prog": "EL AÑO EN QUE NACISTE <LOLITA-XAVIER SARDA>",
+        "share": 9.3,
+        "viewers": 8.510008
+      },
+      {
+        "chan": "La Sexta",
+        "prog": "EQUIPO DE INVESTIGACION <EL SILENCIO DE LOS CORDEROS>",
+        "share": 7.3,
+        "viewers": 75.80001
       }
     ],
     "consumoMin": null,

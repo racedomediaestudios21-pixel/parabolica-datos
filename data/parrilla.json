@@ -2,32 +2,12 @@
   "channels": {
     "la1": [
       {
-        "t": "00:10",
-        "p": "El año en que naciste",
+        "t": "02:20",
+        "p": "Making of",
         "g": "Programa"
       },
       {
-        "t": "01:10",
-        "p": "Viaje al centro de la tele",
-        "g": "Programa"
-      },
-      {
-        "t": "02:10",
-        "p": "Viaje al centro de la tele",
-        "g": "Programa"
-      },
-      {
-        "t": "03:10",
-        "p": "Viaje al centro de la tele",
-        "g": "Programa"
-      },
-      {
-        "t": "04:00",
-        "p": "Making of Desposados",
-        "g": "Programa"
-      },
-      {
-        "t": "04:20",
+        "t": "02:40",
         "p": "Noticias 24 horas",
         "g": "Informativo"
       },
@@ -40,6 +20,26 @@
         "t": "07:00",
         "p": "Noticias 24 horas",
         "g": "Informativo"
+      },
+      {
+        "t": "10:00",
+        "p": "Audiencia abierta",
+        "g": "Programa"
+      },
+      {
+        "t": "10:30",
+        "p": "Noticias 24 horas",
+        "g": "Informativo"
+      },
+      {
+        "t": "11:05",
+        "p": "Viaje al centro de la tele",
+        "g": "Programa"
+      },
+      {
+        "t": "12:00",
+        "p": "Viaje al centro de la tele",
+        "g": "Programa"
       },
       {
         "t": "13:05",
@@ -63,17 +63,22 @@
       },
       {
         "t": "15:55",
-        "p": "Un reino unido",
+        "p": "Indianamanía: Indiana Jones: En busca del Arca perdida",
         "g": "Programa"
       },
       {
-        "t": "17:40",
-        "p": "Solo la verdad",
+        "t": "17:45",
+        "p": "Indianamanía: Indiana Jones y el templo maldito",
         "g": "Programa"
       },
       {
-        "t": "19:20",
+        "t": "19:35",
         "p": "Cosas nuestras",
+        "g": "Programa"
+      },
+      {
+        "t": "20:35",
+        "p": "Aquí la Tierra",
         "g": "Programa"
       },
       {
@@ -82,110 +87,140 @@
         "g": "Informativo"
       },
       {
-        "t": "21:25",
+        "t": "21:50",
         "p": "Deportes 2",
         "g": "Deportivo"
       },
       {
-        "t": "21:30",
-        "p": "Informe semanal",
-        "g": "Programa"
-      },
-      {
         "t": "22:00",
-        "p": "Malas lenguas noche",
+        "p": "Indiana Jones y el reino de la calavera de cristal",
         "g": "Programa"
       }
     ],
     "la2": [
       {
-        "t": "00:50",
-        "p": "Harka",
+        "t": "00:05",
+        "p": "Clara Campoamor, la mujer olvidada",
         "g": "Programa"
       },
       {
-        "t": "02:15",
-        "p": "Las noches del Monumental",
+        "t": "01:35",
+        "p": "La noche temática",
         "g": "Programa"
       },
       {
-        "t": "03:15",
-        "p": "Sinjar",
+        "t": "02:20",
+        "p": "La noche temática",
         "g": "Programa"
       },
       {
-        "t": "05:20",
-        "p": "La 2 express",
+        "t": "03:30",
+        "p": "Mi única familia",
         "g": "Programa"
       },
       {
-        "t": "05:30",
-        "p": "Wild Argentina (Argentina indómita)",
+        "t": "05:05",
+        "p": "Argentina indómita",
         "g": "Programa"
       },
       {
-        "t": "06:20",
-        "p": "Sabores del mundo",
+        "t": "05:55",
+        "p": "¡Qué animal!",
         "g": "Programa"
       },
       {
-        "t": "07:10",
-        "p": "Sabores del mundo",
+        "t": "06:10",
+        "p": "That's English",
         "g": "Programa"
       },
       {
-        "t": "08:00",
+        "t": "06:25",
+        "p": "That's English",
+        "g": "Programa"
+      },
+      {
+        "t": "06:40",
+        "p": "Universo UNED",
+        "g": "Programa"
+      },
+      {
+        "t": "07:40",
+        "p": "Los seis continentes al descubierto",
+        "g": "Programa"
+      },
+      {
+        "t": "08:35",
         "p": "Los conciertos de La 2",
         "g": "Programa"
       },
       {
-        "t": "09:35",
-        "p": "Objetivo igualdad",
+        "t": "09:15",
+        "p": "Shalom",
         "g": "Programa"
       },
       {
-        "t": "09:50",
-        "p": "En lengua de signos",
+        "t": "09:30",
+        "p": "Medina en TVE",
         "g": "Programa"
       },
       {
-        "t": "10:20",
-        "p": "Agrosfera",
+        "t": "09:45",
+        "p": "Buenas noticias TV",
+        "g": "Informativo"
+      },
+      {
+        "t": "10:00",
+        "p": "Últimas preguntas",
         "g": "Programa"
       },
       {
-        "t": "11:00",
+        "t": "10:25",
+        "p": "Testimonio",
+        "g": "Programa"
+      },
+      {
+        "t": "10:30",
+        "p": "El día del Señor",
+        "g": "Programa"
+      },
+      {
+        "t": "11:30",
+        "p": "Pueblo de Dios",
+        "g": "Programa"
+      },
+      {
+        "t": "11:55",
         "p": "La 2 express",
         "g": "Programa"
       },
       {
-        "t": "11:05",
-        "p": "Reduce tu huella",
+        "t": "12:05",
+        "p": "Castillos de leyenda",
         "g": "Programa"
       },
       {
-        "t": "12:00",
-        "p": "El bosque protector",
+        "t": "12:30",
+        "p": "Castillos de leyenda",
         "g": "Programa"
       },
       {
-        "t": "12:25",
-        "p": "De seda y hierro",
+        "t": "13:00",
+        "p": "Flash moda",
         "g": "Programa"
       },
       {
-        "t": "12:55",
-        "p": "Página 2",
+        "t": "13:30",
+        "p": "El escarabajo verde",
         "g": "Programa"
       },
       {
-        "t": "13:25",
-        "p": "Tendido cero",
+        "t": "14:00",
+        "p": "¡Qué animal!",
         "g": "Programa"
       },
       {
         "t": "14:15",
-        "p": "Jara y sedal",
+        "p": "Pipper en ruta",
         "g": "Programa"
       },
       {
@@ -199,7 +234,7 @@
         "g": "Programa"
       },
       {
-        "t": "16:20",
+        "t": "16:25",
         "p": "Grandes documentales",
         "g": "Programa"
       },
@@ -210,68 +245,68 @@
       },
       {
         "t": "17:45",
-        "p": "Cine de barrio. Presentación",
-        "g": "Cine"
-      },
-      {
-        "t": "17:55",
-        "p": "El alegre divorciado",
+        "p": "De tapas por España",
         "g": "Programa"
       },
       {
-        "t": "19:30",
-        "p": "Días de cine",
-        "g": "Cine"
-      },
-      {
-        "t": "20:30",
-        "p": "Atención obras",
+        "t": "18:45",
+        "p": "Beatus Ille",
         "g": "Programa"
       },
       {
-        "t": "21:00",
-        "p": "Cifras y letras",
+        "t": "19:10",
+        "p": "Arqueomanía",
+        "g": "Programa"
+      },
+      {
+        "t": "19:40",
+        "p": "El documental de La 2",
+        "g": "Programa"
+      },
+      {
+        "t": "20:35",
+        "p": "Sin plan",
         "g": "Programa"
       },
       {
         "t": "21:30",
-        "p": "Malas lenguas noche",
+        "p": "Imprescindibles",
         "g": "Programa"
       },
       {
-        "t": "22:00",
-        "p": "Ena",
+        "t": "22:30",
+        "p": "Cachitos de hierro y cromo",
         "g": "Programa"
       },
       {
-        "t": "23:00",
-        "p": "Victoria Eugenia, historia de un amor trágico",
+        "t": "23:40",
+        "p": "Cachitos de hierro y cromo",
         "g": "Programa"
       }
     ],
     "ant3": [
       {
-        "t": "01:15",
-        "p": "La Voz: grandes momentos",
+        "t": "00:55",
+        "p": "Juego de pelotas",
         "g": "Programa"
       },
       {
-        "t": "02:30",
+        "t": "02:15",
         "p": "Sportium Game Show",
         "g": "Programa"
       },
       {
-        "t": "03:15",
+        "t": "03:00",
         "p": "Espacio promocional.",
         "g": "Programa"
       },
       {
-        "t": "03:35",
+        "t": "03:20",
         "p": "Espacio promocional de venta.",
         "g": "Programa"
       },
       {
-        "t": "04:35",
+        "t": "04:20",
         "p": "Juwelo",
         "g": "Programa"
       },
@@ -296,13 +331,23 @@
         "g": "Programa"
       },
       {
-        "t": "09:25",
-        "p": "La Voz",
+        "t": "09:05",
+        "p": "La Voz Kids: grandes momentos",
+        "g": "Programa"
+      },
+      {
+        "t": "10:20",
+        "p": "La Voz Kids: grandes momentos",
+        "g": "Programa"
+      },
+      {
+        "t": "11:40",
+        "p": "La Voz Kids: grandes momentos",
         "g": "Programa"
       },
       {
         "t": "12:55",
-        "p": "Cocina abierta con Karlos Arguiñano",
+        "p": "Cocina Abierta de Joseba Arguiñano",
         "g": "Programa"
       },
       {
@@ -332,12 +377,17 @@
       },
       {
         "t": "16:00",
-        "p": "La mirada tras el espejo",
+        "p": "El secreto de Emy",
         "g": "Programa"
       },
       {
-        "t": "17:50",
-        "p": "El hombre al que condené",
+        "t": "18:00",
+        "p": "Sentimientos equivocados",
+        "g": "Programa"
+      },
+      {
+        "t": "19:30",
+        "p": "Oscuro deseo",
         "g": "Programa"
       },
       {
@@ -357,28 +407,28 @@
       },
       {
         "t": "22:10",
-        "p": "Juego de pelotas",
-        "g": "Programa"
-      },
-      {
-        "t": "23:30",
-        "p": "Juego de pelotas",
+        "p": "El secreto",
         "g": "Programa"
       }
     ],
     "cuatro": [
       {
-        "t": "01:45",
+        "t": "00:25",
+        "p": "Dos policías rebeldes II",
+        "g": "Programa"
+      },
+      {
+        "t": "02:50",
         "p": "Sportium Game Show",
         "g": "Programa"
       },
       {
-        "t": "02:30",
+        "t": "03:35",
         "p": "En el punto de mira",
         "g": "Programa"
       },
       {
-        "t": "03:35",
+        "t": "04:40",
         "p": "Puro Cuatro",
         "g": "Programa"
       },
@@ -393,18 +443,23 @@
         "g": "Programa"
       },
       {
-        "t": "07:35",
+        "t": "07:40",
         "p": "¡Toma salami!",
         "g": "Programa"
       },
       {
-        "t": "08:05",
+        "t": "08:10",
         "p": "¡Toma salami!",
         "g": "Programa"
       },
       {
-        "t": "08:35",
+        "t": "08:40",
         "p": "Volando voy",
+        "g": "Programa"
+      },
+      {
+        "t": "09:50",
+        "p": "Iumiuky",
         "g": "Programa"
       },
       {
@@ -414,6 +469,16 @@
       },
       {
         "t": "11:15",
+        "p": "Viajeros Cuatro",
+        "g": "Programa"
+      },
+      {
+        "t": "11:35",
+        "p": "Planes gourmet",
+        "g": "Programa"
+      },
+      {
+        "t": "11:40",
         "p": "Viajeros Cuatro",
         "g": "Programa"
       },
@@ -439,12 +504,12 @@
       },
       {
         "t": "15:35",
-        "p": "El corredor del laberinto",
+        "p": "El corredor del laberinto: La cura mortal",
         "g": "Programa"
       },
       {
-        "t": "17:40",
-        "p": "El corredor del laberinto: Las pruebas",
+        "t": "18:10",
+        "p": "Los sustitutos",
         "g": "Programa"
       },
       {
@@ -453,23 +518,23 @@
         "g": "Informativo"
       },
       {
-        "t": "20:55",
+        "t": "20:50",
         "p": "ElDesmarque Cuatro",
         "g": "Programa"
       },
       {
-        "t": "21:10",
+        "t": "21:05",
         "p": "El tiempo",
         "g": "Meteorológico"
       },
       {
         "t": "21:15",
-        "p": "Lo sabe, no lo sabe",
+        "p": "Cuarto milenio: arrancando la nave",
         "g": "Programa"
       },
       {
-        "t": "22:00",
-        "p": "Sound of Freedom",
+        "t": "21:45",
+        "p": "Cuarto milenio",
         "g": "Programa"
       }
     ],
@@ -490,7 +555,7 @@
         "g": "Programa"
       },
       {
-        "t": "03:15",
+        "t": "03:10",
         "p": "Love Shopping TV",
         "g": "Programa"
       },
@@ -500,32 +565,32 @@
         "g": "Programa"
       },
       {
-        "t": "07:30",
+        "t": "07:55",
         "p": "Enphorma",
         "g": "Programa"
       },
       {
-        "t": "07:45",
+        "t": "08:10",
         "p": "Love Shopping TV",
         "g": "Programa"
       },
       {
-        "t": "08:20",
+        "t": "08:40",
+        "p": "Got Talent España. Momentazos",
+        "g": "Programa"
+      },
+      {
+        "t": "09:45",
         "p": "Got Talent España",
         "g": "Programa"
       },
       {
-        "t": "11:15",
-        "p": "Más que coches",
-        "g": "Programa"
-      },
-      {
-        "t": "12:15",
+        "t": "12:25",
         "p": "El precio justo",
         "g": "Programa"
       },
       {
-        "t": "13:40",
+        "t": "13:45",
         "p": "El precio justo",
         "g": "Programa"
       },
@@ -566,58 +631,53 @@
       },
       {
         "t": "22:00",
-        "p": "Vengadores: Endgame",
+        "p": "Gran Hermano VIP. Noche de confesiones",
         "g": "Programa"
       }
     ],
     "lasexta": [
       {
-        "t": "00:45",
+        "t": "02:20",
         "p": "Equipo de investigación",
         "g": "Programa"
       },
       {
-        "t": "02:00",
-        "p": "Equipo de investigación",
-        "g": "Programa"
-      },
-      {
-        "t": "02:40",
+        "t": "03:30",
         "p": "La casa de juego de Pokerstars",
         "g": "Programa"
       },
       {
-        "t": "03:20",
+        "t": "04:10",
         "p": "Mega casino live experience",
         "g": "Programa"
       },
       {
-        "t": "03:40",
+        "t": "04:25",
         "p": "Sportium Game Show",
         "g": "Programa"
       },
       {
-        "t": "04:20",
+        "t": "05:00",
         "p": "Espacio promocional.",
         "g": "Programa"
       },
       {
-        "t": "04:40",
+        "t": "05:15",
         "p": "Espacio promocional de venta.",
         "g": "Programa"
       },
       {
-        "t": "05:25",
+        "t": "05:20",
         "p": "Espacio promocional.",
         "g": "Programa"
       },
       {
-        "t": "05:45",
+        "t": "05:30",
         "p": "Equipo de investigación",
         "g": "Programa"
       },
       {
-        "t": "06:40",
+        "t": "06:30",
         "p": "Equipo de investigación",
         "g": "Programa"
       },
@@ -632,17 +692,17 @@
         "g": "Programa"
       },
       {
-        "t": "10:45",
+        "t": "10:35",
         "p": "Equipo de investigación",
         "g": "Programa"
       },
       {
-        "t": "11:55",
+        "t": "11:35",
         "p": "Equipo de investigación",
         "g": "Programa"
       },
       {
-        "t": "12:55",
+        "t": "12:45",
         "p": "Equipo de investigación",
         "g": "Programa"
       },
@@ -672,34 +732,29 @@
         "g": "Informativo"
       },
       {
-        "t": "21:00",
+        "t": "21:05",
         "p": "La Sexta deportes",
         "g": "Deportivo"
       },
       {
-        "t": "21:10",
+        "t": "21:20",
         "p": "La Sexta meteo",
         "g": "Meteorológico"
       },
       {
-        "t": "21:15",
-        "p": "Las claves de Xplica",
+        "t": "21:30",
+        "p": "Salvados",
         "g": "Programa"
       },
       {
-        "t": "21:35",
-        "p": "La Sexta Xplica",
+        "t": "22:30",
+        "p": "Salvados",
         "g": "Programa"
       }
     ],
     "fdf": [
       {
-        "t": "00:04",
-        "p": "La que se avecina",
-        "g": "Programa"
-      },
-      {
-        "t": "01:45",
+        "t": "01:29",
         "p": "La que se avecina",
         "g": "Programa"
       },
@@ -714,67 +769,67 @@
         "g": "Programa"
       },
       {
-        "t": "04:04",
+        "t": "03:44",
         "p": "La que se avecina",
         "g": "Programa"
       },
       {
-        "t": "05:30",
+        "t": "05:22",
         "p": "La que se avecina",
         "g": "Programa"
       },
       {
-        "t": "06:41",
+        "t": "06:37",
         "p": "Love Shopping TV FDF",
         "g": "Programa"
       },
       {
-        "t": "07:11",
+        "t": "07:07",
         "p": "Miramimúsica",
         "g": "Programa"
       },
       {
-        "t": "07:17",
+        "t": "07:15",
         "p": "¡Toma salami!",
         "g": "Programa"
       },
       {
-        "t": "07:36",
+        "t": "07:43",
         "p": "Aída",
         "g": "Programa"
       },
       {
-        "t": "08:28",
+        "t": "08:34",
         "p": "Aída",
         "g": "Programa"
       },
       {
-        "t": "09:27",
+        "t": "09:33",
         "p": "Aída",
         "g": "Programa"
       },
       {
-        "t": "10:36",
+        "t": "10:33",
         "p": "Aída",
         "g": "Programa"
       },
       {
-        "t": "11:36",
+        "t": "11:39",
         "p": "Aída",
         "g": "Programa"
       },
       {
-        "t": "12:46",
+        "t": "12:49",
         "p": "Aída",
         "g": "Programa"
       },
       {
-        "t": "13:47",
+        "t": "13:57",
         "p": "La que se avecina",
         "g": "Programa"
       },
       {
-        "t": "15:55",
+        "t": "16:01",
         "p": "La que se avecina",
         "g": "Programa"
       },
@@ -789,45 +844,40 @@
         "g": "Programa"
       },
       {
-        "t": "20:42",
+        "t": "20:32",
         "p": "La que se avecina",
         "g": "Programa"
       },
       {
         "t": "22:20",
-        "p": "Isi & Disi: Alto voltaje",
-        "g": "Programa"
-      },
-      {
-        "t": "23:57",
-        "p": "La que se avecina",
+        "p": "El monje",
         "g": "Programa"
       }
     ],
     "neox": [
       {
-        "t": "00:20",
-        "p": "Un crimen perfecto",
+        "t": "01:35",
+        "p": "Hombres de élite",
         "g": "Programa"
       },
       {
-        "t": "02:15",
+        "t": "03:15",
         "p": "European Poker Tour",
         "g": "Programa"
       },
       {
-        "t": "02:40",
+        "t": "03:45",
         "p": "La noche de casino pause & play",
         "g": "Programa"
       },
       {
-        "t": "03:00",
+        "t": "04:05",
         "p": "Sportium Game Show",
         "g": "Programa"
       },
       {
-        "t": "03:40",
-        "p": "Minutos musicales",
+        "t": "04:45",
+        "p": "Espacio promocional de venta.",
         "g": "Programa"
       },
       {
@@ -836,238 +886,233 @@
         "g": "Programa"
       },
       {
-        "t": "10:50",
+        "t": "10:55",
         "p": "Friends",
         "g": "Programa"
       },
       {
-        "t": "11:16",
+        "t": "11:21",
         "p": "Friends",
         "g": "Programa"
       },
       {
-        "t": "11:42",
+        "t": "11:47",
         "p": "Friends",
         "g": "Programa"
       },
       {
-        "t": "12:08",
+        "t": "12:13",
         "p": "Friends",
         "g": "Programa"
       },
       {
-        "t": "12:34",
+        "t": "12:39",
         "p": "Friends",
         "g": "Programa"
       },
       {
-        "t": "13:00",
+        "t": "13:05",
         "p": "Friends",
         "g": "Programa"
       },
       {
-        "t": "13:26",
-        "p": "Friends",
-        "g": "Programa"
-      },
-      {
-        "t": "13:50",
+        "t": "13:30",
         "p": "Los Simpson",
         "g": "Programa"
       },
       {
-        "t": "14:18",
+        "t": "13:58",
         "p": "Los Simpson",
         "g": "Programa"
       },
       {
-        "t": "14:46",
+        "t": "14:26",
         "p": "Los Simpson",
         "g": "Programa"
       },
       {
-        "t": "15:14",
+        "t": "14:54",
         "p": "Los Simpson",
         "g": "Programa"
       },
       {
-        "t": "15:40",
-        "p": "Noche en el museo",
+        "t": "15:20",
+        "p": "Colombiana",
         "g": "Programa"
       },
       {
-        "t": "17:45",
-        "p": "Noche en el museo II",
+        "t": "17:25",
+        "p": "Salvar al soldado Ryan",
         "g": "Programa"
       },
       {
-        "t": "19:40",
-        "p": "Noche en el museo: El secreto del faraón",
+        "t": "20:15",
+        "p": "Los perdedores",
         "g": "Programa"
       },
       {
-        "t": "21:25",
-        "p": "Wonder",
-        "g": "Programa"
-      },
-      {
-        "t": "23:40",
-        "p": "Un pequeño favor",
+        "t": "22:10",
+        "p": "Midway",
         "g": "Programa"
       }
     ],
     "divinity": [
       {
-        "t": "01:25",
-        "p": "9-1-1",
+        "t": "00:30",
+        "p": "The Resident",
         "g": "Programa"
       },
       {
-        "t": "02:15",
-        "p": "9-1-1",
+        "t": "01:15",
+        "p": "The Resident",
+        "g": "Programa"
+      },
+      {
+        "t": "02:05",
+        "p": "New Amsterdam",
         "g": "Programa"
       },
       {
         "t": "02:50",
-        "p": "9-1-1",
+        "p": "New Amsterdam",
         "g": "Programa"
       },
       {
-        "t": "03:20",
-        "p": "9-1-1",
+        "t": "02:55",
+        "p": "New Amsterdam",
         "g": "Programa"
       },
       {
-        "t": "04:00",
-        "p": "9-1-1",
+        "t": "03:25",
+        "p": "New Amsterdam",
+        "g": "Programa"
+      },
+      {
+        "t": "04:05",
+        "p": "New Amsterdam",
         "g": "Programa"
       },
       {
         "t": "04:45",
-        "p": "9-1-1",
+        "p": "New Amsterdam",
         "g": "Programa"
       },
       {
-        "t": "05:30",
-        "p": "9-1-1",
+        "t": "05:25",
+        "p": "New Amsterdam",
         "g": "Programa"
       },
       {
-        "t": "06:10",
+        "t": "05:55",
         "p": "Taquilla Mediaset",
         "g": "Programa"
       },
       {
-        "t": "06:15",
-        "p": "Conectamos Empleo",
-        "g": "Programa"
-      },
-      {
-        "t": "07:00",
+        "t": "07:04",
         "p": "Veterinario en la ciudad",
         "g": "Programa"
       },
       {
-        "t": "07:15",
+        "t": "07:25",
         "p": "Veterinario en la ciudad",
         "g": "Programa"
       },
       {
-        "t": "07:55",
+        "t": "07:50",
         "p": "Love Shopping TV",
         "g": "Programa"
       },
       {
-        "t": "08:25",
+        "t": "08:20",
         "p": "Veterinario en la ciudad",
         "g": "Programa"
       },
       {
-        "t": "09:00",
-        "p": "Tu casa a juicio Vancouver",
+        "t": "08:45",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "09:50",
-        "p": "Tu casa a juicio Vancouver",
+        "t": "09:30",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "10:40",
-        "p": "Tu casa a juicio Vancouver",
+        "t": "10:25",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "12:00",
-        "p": "Tu casa a juicio Vancouver",
+        "t": "11:20",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "12:55",
-        "p": "Tu casa a juicio Vancouver",
+        "t": "12:15",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "13:45",
-        "p": "Tu casa a juicio Vancouver",
+        "t": "13:10",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "14:35",
-        "p": "Tu casa a juicio Vancouver",
+        "t": "14:05",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "15:30",
-        "p": "Reformas zombies",
+        "t": "15:05",
+        "p": "Tu casa a juicio",
         "g": "Programa"
       },
       {
-        "t": "16:20",
-        "p": "Reformas zombies",
+        "t": "15:55",
+        "p": "Vender para comprar",
         "g": "Programa"
       },
       {
-        "t": "17:15",
-        "p": "Reformas zombies",
+        "t": "16:50",
+        "p": "Vender para comprar",
         "g": "Programa"
       },
       {
-        "t": "18:10",
-        "p": "Reformas zombies",
+        "t": "17:45",
+        "p": "Vender para comprar",
         "g": "Programa"
       },
       {
-        "t": "19:15",
-        "p": "Reformas zombies",
+        "t": "18:40",
+        "p": "Vender para comprar",
         "g": "Programa"
       },
       {
-        "t": "20:00",
-        "p": "Reformas zombies millonarias",
+        "t": "19:25",
+        "p": "Vender para comprar",
         "g": "Programa"
       },
       {
-        "t": "21:00",
-        "p": "Reformas zombies millonarias",
+        "t": "20:20",
+        "p": "Vender para comprar",
         "g": "Programa"
       },
       {
-        "t": "22:00",
-        "p": "The Resident",
+        "t": "21:30",
+        "p": "Vender para comprar",
         "g": "Programa"
       },
       {
-        "t": "22:50",
-        "p": "The Resident",
+        "t": "22:25",
+        "p": "Fire Country",
         "g": "Programa"
       },
       {
-        "t": "23:40",
-        "p": "The Resident",
+        "t": "23:05",
+        "p": "Fire Country",
         "g": "Programa"
       }
     ]
   },
-  "updatedAt": "2026-12-12T10:57:37.566Z"
+  "updatedAt": "2026-12-13T02:44:12.204Z"
 }

@@ -2,71 +2,71 @@
   "ranking": [
     {
       "name": "Temáticas de Pago",
-      "share": 16.1,
+      "share": 16.9,
       "color": "#0a3d62"
     },
     {
-      "name": "Antena 3",
-      "share": 10.1,
-      "color": "#3ecf8e"
-    },
-    {
       "name": "La 1",
-      "share": 9.9,
+      "share": 11.4,
       "color": "#00a8e8"
     },
     {
+      "name": "Antena 3",
+      "share": 9.9,
+      "color": "#3ecf8e"
+    },
+    {
       "name": "Autonómicas (FORTA)",
-      "share": 9.2,
+      "share": 8.3,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 7.3,
+      "share": 7,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 6.4,
+      "share": 5.9,
       "color": "#3ecf8e"
     }
   ],
-  "dataDate": null,
+  "dataDate": "2026-12-13",
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
-      "chan": "Antena3",
-      "prog": "JUEGO DE PELOTAS",
-      "share": 10.8,
-      "viewers": 10.480002
+      "chan": "La1",
+      "prog": "PELICULA DE LA SEMANA <INDIANA JONES Y EL REINO DE LA CALAVERA DE CRISTAL>",
+      "share": 12.5,
+      "viewers": 13.460002
     },
     {
-      "chan": "Telecinco",
-      "prog": "CINE 5 ESTRELLAS <VENGADORES:ENDGAME>",
-      "share": 9.6,
-      "viewers": 7.680004
+      "chan": "Antena3",
+      "prog": "EL SECRETO",
+      "share": 10.8,
+      "viewers": 9.140004
     },
     {
       "chan": "La1",
-      "prog": "MALAS LENGUAS NOCHE",
-      "share": 8.3,
-      "viewers": 5.480006
+      "prog": "CINE <BAD BOYS:RIDE OR DIE>",
+      "share": 9.9,
+      "viewers": 4.630007
     },
     {
-      "chan": "Cuatro",
-      "prog": "LO SABE NO LO SABE",
-      "share": 4,
-      "viewers": 4.080008
+      "chan": "La Séptima",
+      "prog": "LA ULTIMA HORA",
+      "share": 3.5,
+      "viewers": 4.250009
     },
     {
-      "chan": "La Sexta",
-      "prog": "LASEXTA _XPLICA/.",
-      "share": 5.1,
-      "viewers": 36.10001
+      "chan": "La2",
+      "prog": "IMPRESCINDIBLES",
+      "share": 3.2,
+      "viewers": 0.4
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-13T17:23:55.682Z"
+  "updatedAt": "2026-12-14T07:40:20.390Z"
 }

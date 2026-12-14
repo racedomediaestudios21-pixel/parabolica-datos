@@ -1,95 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "ranking": [
-      {
-        "name": "Antena 3",
-        "share": 15,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "La 1",
-        "share": 12,
-        "color": "#00a8e8"
-      },
-      {
-        "name": "Telecinco",
-        "share": 9.8,
-        "color": "#39a935"
-      },
-      {
-        "name": "Temáticas de Pago",
-        "share": 9.2,
-        "color": "#0a3d62"
-      },
-      {
-        "name": "Cuatro",
-        "share": 7.9,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "Autonómicas (FORTA)",
-        "share": 7.3,
-        "color": "#e51c23"
-      },
-      {
-        "name": "laSexta",
-        "share": 6.1,
-        "color": "#3ecf8e"
-      }
-    ],
-    "masVisto": {
-      "prog": "ANTENA 3 NOTICIAS 1",
-      "chan": "Antena3",
-      "time": "14:58",
-      "viewers": 2773000,
-      "share": 24.4
-    },
-    "minutoOro": {
-      "time": "21:04",
-      "chan": "Antena3",
-      "prog": "PASAPALABRA",
-      "viewers": 3281000
-    },
-    "prime": [
-      {
-        "chan": "Antena3",
-        "prog": "EL HORMIGUERO <ALBERTO NUÑEZ FEIJOO>",
-        "share": 19,
-        "viewers": 24.550002
-      },
-      {
-        "chan": "Telecinco",
-        "prog": "FIRST DATES",
-        "share": 9.3,
-        "viewers": 12.040004
-      },
-      {
-        "chan": "Antena3",
-        "prog": "LA MESA",
-        "share": 14.3,
-        "viewers": 8.480007
-      },
-      {
-        "chan": "La2",
-        "prog": "CIFRAS Y LETRAS",
-        "share": 4.4,
-        "viewers": 5.970009
-      },
-      {
-        "chan": "Cuatro",
-        "prog": "EL BLOCKBUSTER <LLAMAN A LA PUERTA(2023)>",
-        "share": 6.4,
-        "viewers": 0.456
-      }
-    ],
-    "consumoMin": 192,
-    "espectadoresTotales": {
-      "viewers": 29406000,
-      "percent": 61.8
-    }
-  },
-  {
     "date": "2026-11-12",
     "ranking": [
       {
@@ -2546,6 +2456,77 @@
         "prog": "LASEXTA _XPLICA/.",
         "share": 5.1,
         "viewers": 36.10001
+      }
+    ],
+    "consumoMin": null,
+    "espectadoresTotales": null
+  },
+  {
+    "date": "2026-12-13",
+    "ranking": [
+      {
+        "name": "Temáticas de Pago",
+        "share": 16.9,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "La 1",
+        "share": 11.4,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Antena 3",
+        "share": 9.9,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 8.3,
+        "color": "#e51c23"
+      },
+      {
+        "name": "Telecinco",
+        "share": 7,
+        "color": "#39a935"
+      },
+      {
+        "name": "Cuatro",
+        "share": 5.9,
+        "color": "#3ecf8e"
+      }
+    ],
+    "masVisto": null,
+    "minutoOro": null,
+    "prime": [
+      {
+        "chan": "La1",
+        "prog": "PELICULA DE LA SEMANA <INDIANA JONES Y EL REINO DE LA CALAVERA DE CRISTAL>",
+        "share": 12.5,
+        "viewers": 13.460002
+      },
+      {
+        "chan": "Antena3",
+        "prog": "EL SECRETO",
+        "share": 10.8,
+        "viewers": 9.140004
+      },
+      {
+        "chan": "La1",
+        "prog": "CINE <BAD BOYS:RIDE OR DIE>",
+        "share": 9.9,
+        "viewers": 4.630007
+      },
+      {
+        "chan": "La Séptima",
+        "prog": "LA ULTIMA HORA",
+        "share": 3.5,
+        "viewers": 4.250009
+      },
+      {
+        "chan": "La2",
+        "prog": "IMPRESCINDIBLES",
+        "share": 3.2,
+        "viewers": 0.4
       }
     ],
     "consumoMin": null,

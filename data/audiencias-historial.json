@@ -1,89 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "ranking": [
-      {
-        "name": "La 1",
-        "share": 17.9,
-        "color": "#00a8e8"
-      },
-      {
-        "name": "Antena 3",
-        "share": 12.6,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "Telecinco",
-        "share": 9.7,
-        "color": "#39a935"
-      },
-      {
-        "name": "Temáticas de Pago",
-        "share": 8.6,
-        "color": "#0a3d62"
-      },
-      {
-        "name": "Autonómicas (FORTA)",
-        "share": 8.3,
-        "color": "#e51c23"
-      },
-      {
-        "name": "Cuatro",
-        "share": 7.8,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "laSexta",
-        "share": 5.2,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "La 2",
-        "share": 2.8,
-        "color": "#ff7a00"
-      }
-    ],
-    "masVisto": {
-      "prog": "el partido R.CHECA-ESPAÑA de FUTBOL:UEFA NATIONS LEAGUE",
-      "chan": "La1",
-      "time": "20:46",
-      "viewers": 4139000,
-      "share": 30.9
-    },
-    "minutoOro": null,
-    "prime": [
-      {
-        "chan": "La1",
-        "prog": "EL PERRO ANDALUZ BY MANU SANCHEZ <PEDRO SANCHEZ>",
-        "share": 25.7,
-        "viewers": 28.520003
-      },
-      {
-        "chan": "Antena3",
-        "prog": "EL HORMIGUERO <EDUARD FERNANDEZ>",
-        "share": 11.2,
-        "viewers": 15.060005
-      },
-      {
-        "chan": "La1",
-        "prog": "MAS EL PERRO ANDALUZ BY MANU SANCHEZ <CHAMBAO-ANTONIO REGUERA>",
-        "share": 17.2,
-        "viewers": 10.830009
-      },
-      {
-        "chan": "La Sexta",
-        "prog": "EL INTERMEDIO",
-        "share": 4.9,
-        "viewers": 0.668
-      }
-    ],
-    "consumoMin": 170,
-    "espectadoresTotales": {
-      "viewers": 28070000,
-      "percent": 59
-    }
-  },
-  {
     "date": "2026-11-13",
     "ranking": [
       {
@@ -2527,6 +2443,82 @@
         "prog": "IMPRESCINDIBLES",
         "share": 3.2,
         "viewers": 0.4
+      }
+    ],
+    "consumoMin": null,
+    "espectadoresTotales": null
+  },
+  {
+    "date": "2026-12-14",
+    "ranking": [
+      {
+        "name": "Antena 3",
+        "share": 13.7,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 1",
+        "share": 11.7,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Temáticas de Pago",
+        "share": 10.1,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 9.1,
+        "color": "#e51c23"
+      },
+      {
+        "name": "Telecinco",
+        "share": 8.3,
+        "color": "#39a935"
+      },
+      {
+        "name": "Cuatro",
+        "share": 7.7,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 2",
+        "share": 3.7,
+        "color": "#ff7a00"
+      }
+    ],
+    "masVisto": null,
+    "minutoOro": null,
+    "prime": [
+      {
+        "chan": "Antena3",
+        "prog": "EL HORMIGUERO <DANI MARTIN>",
+        "share": 14,
+        "viewers": 17.140002
+      },
+      {
+        "chan": "Cuatro",
+        "prog": "HORIZONTE",
+        "share": 10.5,
+        "viewers": 13.090004
+      },
+      {
+        "chan": "La1",
+        "prog": "EL ESCONDITE",
+        "share": 10.8,
+        "viewers": 8.240006
+      },
+      {
+        "chan": "La2",
+        "prog": "CIFRAS Y LETRAS",
+        "share": 5.7,
+        "viewers": 7.320008
+      },
+      {
+        "chan": "Cuatro",
+        "prog": "EL COMITE",
+        "share": 11.4,
+        "viewers": 66.20001
       }
     ],
     "consumoMin": null,

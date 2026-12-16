@@ -1,72 +1,77 @@
 {
   "ranking": [
     {
-      "name": "Temáticas de Pago",
-      "share": 16.9,
-      "color": "#0a3d62"
-    },
-    {
-      "name": "La 1",
-      "share": 11.4,
-      "color": "#00a8e8"
-    },
-    {
       "name": "Antena 3",
-      "share": 9.9,
+      "share": 13.7,
       "color": "#3ecf8e"
     },
     {
+      "name": "La 1",
+      "share": 11.7,
+      "color": "#00a8e8"
+    },
+    {
+      "name": "Temáticas de Pago",
+      "share": 10.1,
+      "color": "#0a3d62"
+    },
+    {
       "name": "Autonómicas (FORTA)",
-      "share": 8.3,
+      "share": 9.1,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 7,
+      "share": 8.3,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 5.9,
+      "share": 7.7,
       "color": "#3ecf8e"
+    },
+    {
+      "name": "La 2",
+      "share": 3.7,
+      "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-13",
+  "dataDate": "2026-12-14",
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
-      "chan": "La1",
-      "prog": "PELICULA DE LA SEMANA <INDIANA JONES Y EL REINO DE LA CALAVERA DE CRISTAL>",
-      "share": 12.5,
-      "viewers": 13.460002
-    },
-    {
       "chan": "Antena3",
-      "prog": "EL SECRETO",
-      "share": 10.8,
-      "viewers": 9.140004
+      "prog": "EL HORMIGUERO <DANI MARTIN>",
+      "share": 14,
+      "viewers": 17.140002
+    },
+    {
+      "chan": "Cuatro",
+      "prog": "HORIZONTE",
+      "share": 10.5,
+      "viewers": 13.090004
     },
     {
       "chan": "La1",
-      "prog": "CINE <BAD BOYS:RIDE OR DIE>",
-      "share": 9.9,
-      "viewers": 4.630007
-    },
-    {
-      "chan": "La Séptima",
-      "prog": "LA ULTIMA HORA",
-      "share": 3.5,
-      "viewers": 4.250009
+      "prog": "EL ESCONDITE",
+      "share": 10.8,
+      "viewers": 8.240006
     },
     {
       "chan": "La2",
-      "prog": "IMPRESCINDIBLES",
-      "share": 3.2,
-      "viewers": 0.4
+      "prog": "CIFRAS Y LETRAS",
+      "share": 5.7,
+      "viewers": 7.320008
+    },
+    {
+      "chan": "Cuatro",
+      "prog": "EL COMITE",
+      "share": 11.4,
+      "viewers": 66.20001
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-15T04:55:37.791Z"
+  "updatedAt": "2026-12-16T01:01:01.812Z"
 }

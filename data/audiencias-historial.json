@@ -1,89 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "ranking": [
-      {
-        "name": "Antena 3",
-        "share": 13.7,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "Temáticas de Pago",
-        "share": 10.3,
-        "color": "#0a3d62"
-      },
-      {
-        "name": "Telecinco",
-        "share": 10.3,
-        "color": "#39a935"
-      },
-      {
-        "name": "La 1",
-        "share": 10.1,
-        "color": "#00a8e8"
-      },
-      {
-        "name": "Autonómicas (FORTA)",
-        "share": 8.3,
-        "color": "#e51c23"
-      },
-      {
-        "name": "laSexta",
-        "share": 6.8,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "Cuatro",
-        "share": 6.3,
-        "color": "#3ecf8e"
-      }
-    ],
-    "masVisto": {
-      "prog": "ANTENA 3 NOTICIAS 1",
-      "chan": "Antena3",
-      "time": "14:58",
-      "viewers": 2099000,
-      "share": 22.9
-    },
-    "minutoOro": {
-      "time": "21:04",
-      "chan": "Antena3",
-      "prog": "PASAPALABRA",
-      "viewers": 2508000
-    },
-    "prime": [
-      {
-        "chan": "Telecinco",
-        "prog": "FIRST DATES",
-        "share": 9.7,
-        "viewers": 11.000004
-      },
-      {
-        "chan": "Cuatro",
-        "prog": "HORIZONTE",
-        "share": 8.2,
-        "viewers": 9.310007
-      },
-      {
-        "chan": "La1",
-        "prog": "CUANTA GUERRA <RAFAEL Y MATILDE,DOS COMICOS CON EL CORAZON PARTIDO>",
-        "share": 5.6,
-        "viewers": 5.780009
-      },
-      {
-        "chan": "La Séptima",
-        "prog": "ENTREVISTA <OSCAR LOPEZ>",
-        "share": 3.5,
-        "viewers": 0.409
-      }
-    ],
-    "consumoMin": 162,
-    "espectadoresTotales": {
-      "viewers": 27078000,
-      "percent": 56.9
-    }
-  },
-  {
     "date": "2026-11-14",
     "ranking": [
       {
@@ -2519,6 +2435,76 @@
         "prog": "EL COMITE",
         "share": 11.4,
         "viewers": 66.20001
+      }
+    ],
+    "consumoMin": null,
+    "espectadoresTotales": null
+  },
+  {
+    "date": "2026-12-15",
+    "ranking": [
+      {
+        "name": "Antena 3",
+        "share": 13.5,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 1",
+        "share": 12.8,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Temáticas de Pago",
+        "share": 9.9,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 9.8,
+        "color": "#e51c23"
+      },
+      {
+        "name": "Telecinco",
+        "share": 8.8,
+        "color": "#39a935"
+      },
+      {
+        "name": "Cuatro",
+        "share": 7.5,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 2",
+        "share": 3.4,
+        "color": "#ff7a00"
+      }
+    ],
+    "masVisto": null,
+    "minutoOro": null,
+    "prime": [
+      {
+        "chan": "Antena3",
+        "prog": "EL HORMIGUERO <LOS MORANCOS>",
+        "share": 13.8,
+        "viewers": 17.420003
+      },
+      {
+        "chan": "La1",
+        "prog": "LA CENA DE LOS IDIOTAS <EL GRAN ARMARIO>",
+        "share": 10.6,
+        "viewers": 9.890005
+      },
+      {
+        "chan": "Antena3",
+        "prog": "EN TIERRA LEJANA",
+        "share": 12.3,
+        "viewers": 8.060007
+      },
+      {
+        "chan": "La2",
+        "prog": "CIFRAS Y LETRAS",
+        "share": 4.8,
+        "viewers": 63.00001
       }
     ],
     "consumoMin": null,

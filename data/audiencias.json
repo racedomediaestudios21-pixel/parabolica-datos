@@ -1,77 +1,10 @@
 {
-  "ranking": [
-    {
-      "name": "Antena 3",
-      "share": 13.3,
-      "color": "#3ecf8e"
-    },
-    {
-      "name": "La 1",
-      "share": 12.1,
-      "color": "#00a8e8"
-    },
-    {
-      "name": "Temáticas de Pago",
-      "share": 10.9,
-      "color": "#0a3d62"
-    },
-    {
-      "name": "Autonómicas (FORTA)",
-      "share": 9.2,
-      "color": "#e51c23"
-    },
-    {
-      "name": "Telecinco",
-      "share": 8.5,
-      "color": "#39a935"
-    },
-    {
-      "name": "Cuatro",
-      "share": 6.5,
-      "color": "#3ecf8e"
-    },
-    {
-      "name": "La 2",
-      "share": 3.2,
-      "color": "#ff7a00"
-    }
-  ],
+  "ranking": [],
   "dataDate": null,
   "masVisto": null,
   "minutoOro": null,
-  "prime": [
-    {
-      "chan": "Antena3",
-      "prog": "EL HORMIGUERO <PABLO ALBORAN>",
-      "share": 13.2,
-      "viewers": 15.530002
-    },
-    {
-      "chan": "Cuatro",
-      "prog": "HORIZONTE",
-      "share": 9.2,
-      "viewers": 10.880004
-    },
-    {
-      "chan": "Telecinco",
-      "prog": "FIRST DATES",
-      "share": 7.8,
-      "viewers": 9.200006
-    },
-    {
-      "chan": "Antena3",
-      "prog": "LA MESA",
-      "share": 12.6,
-      "viewers": 6.760009
-    },
-    {
-      "chan": "La2",
-      "prog": "CIFRAS Y LETRAS",
-      "share": 5,
-      "viewers": 0.612
-    }
-  ],
+  "prime": [],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-17T09:36:32.937Z"
+  "updatedAt": "2026-12-17T16:26:27.815Z"
 }

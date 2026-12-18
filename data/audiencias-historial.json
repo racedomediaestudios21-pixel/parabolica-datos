@@ -1,84 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "ranking": [
-      {
-        "name": "La 1",
-        "share": 18.4,
-        "color": "#00a8e8"
-      },
-      {
-        "name": "Temáticas de Pago",
-        "share": 13.1,
-        "color": "#0a3d62"
-      },
-      {
-        "name": "Antena 3",
-        "share": 9.1,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "Telecinco",
-        "share": 7.5,
-        "color": "#39a935"
-      },
-      {
-        "name": "Autonómicas (FORTA)",
-        "share": 6.4,
-        "color": "#e51c23"
-      },
-      {
-        "name": "Cuatro",
-        "share": 6.3,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "laSexta",
-        "share": 4.4,
-        "color": "#3ecf8e"
-      }
-    ],
-    "masVisto": {
-      "prog": "el partido ESPAÑA-INGLATERRA de FUTBOL:UEFA NATIONS LEAGUE",
-      "chan": "La1",
-      "time": "20:48",
-      "viewers": 6506000,
-      "share": 44.1
-    },
-    "minutoOro": null,
-    "prime": [
-      {
-        "chan": "La1",
-        "prog": "PELICULA DE LA SEMANA <EL MENSAJERO(SNITCH)>",
-        "share": 15.7,
-        "viewers": 14.320003
-      },
-      {
-        "chan": "Antena3",
-        "prog": "EL SECRETO",
-        "share": 9.3,
-        "viewers": 8.900005
-      },
-      {
-        "chan": "Cuatro",
-        "prog": "CUARTO MILENIO",
-        "share": 5.8,
-        "viewers": 5.610008
-      },
-      {
-        "chan": "La Sexta",
-        "prog": "SALVADOS <EL ENCUENTRO>",
-        "share": 2.7,
-        "viewers": 41.20001
-      }
-    ],
-    "consumoMin": 185,
-    "espectadoresTotales": {
-      "viewers": 28969000,
-      "percent": 60.9
-    }
-  },
-  {
     "date": "2026-11-16",
     "ranking": [
       {
@@ -2491,6 +2412,82 @@
         "prog": "CIFRAS Y LETRAS",
         "share": 5,
         "viewers": 0.612
+      }
+    ],
+    "consumoMin": null,
+    "espectadoresTotales": null
+  },
+  {
+    "date": "2026-12-17",
+    "ranking": [
+      {
+        "name": "Antena 3",
+        "share": 12.8,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 1",
+        "share": 12.3,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Temáticas de Pago",
+        "share": 11.4,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "Telecinco",
+        "share": 9,
+        "color": "#39a935"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 8.6,
+        "color": "#e51c23"
+      },
+      {
+        "name": "Cuatro",
+        "share": 7.3,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 2",
+        "share": 3.4,
+        "color": "#ff7a00"
+      }
+    ],
+    "masVisto": null,
+    "minutoOro": null,
+    "prime": [
+      {
+        "chan": "Antena3",
+        "prog": "EL HORMIGUERO <LUIS FONSI>",
+        "share": 12.6,
+        "viewers": 15.000002
+      },
+      {
+        "chan": "Cuatro",
+        "prog": "ENTREVISTA <ISABEL DIAZ AYUSO>",
+        "share": 10.4,
+        "viewers": 12.580004
+      },
+      {
+        "chan": "La1",
+        "prog": "EL PERRO ANDALUZ BY MANU SANCHEZ <MIGUEL ANGEL REVILLA>",
+        "share": 15.2,
+        "viewers": 9.240006
+      },
+      {
+        "chan": "La Sexta",
+        "prog": "EL INTERMEDIO",
+        "share": 5.8,
+        "viewers": 6.980009
+      },
+      {
+        "chan": "La2",
+        "prog": "CIFRAS Y LETRAS",
+        "share": 4.7,
+        "viewers": 0.574
       }
     ],
     "consumoMin": null,

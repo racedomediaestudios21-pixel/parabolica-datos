@@ -1,10 +1,77 @@
 {
-  "ranking": [],
-  "dataDate": null,
+  "ranking": [
+    {
+      "name": "Antena 3",
+      "share": 12.8,
+      "color": "#3ecf8e"
+    },
+    {
+      "name": "La 1",
+      "share": 12.3,
+      "color": "#00a8e8"
+    },
+    {
+      "name": "Temáticas de Pago",
+      "share": 11.4,
+      "color": "#0a3d62"
+    },
+    {
+      "name": "Telecinco",
+      "share": 9,
+      "color": "#39a935"
+    },
+    {
+      "name": "Autonómicas (FORTA)",
+      "share": 8.6,
+      "color": "#e51c23"
+    },
+    {
+      "name": "Cuatro",
+      "share": 7.3,
+      "color": "#3ecf8e"
+    },
+    {
+      "name": "La 2",
+      "share": 3.4,
+      "color": "#ff7a00"
+    }
+  ],
+  "dataDate": "2026-12-17",
   "masVisto": null,
   "minutoOro": null,
-  "prime": [],
+  "prime": [
+    {
+      "chan": "Antena3",
+      "prog": "EL HORMIGUERO <LUIS FONSI>",
+      "share": 12.6,
+      "viewers": 15.000002
+    },
+    {
+      "chan": "Cuatro",
+      "prog": "ENTREVISTA <ISABEL DIAZ AYUSO>",
+      "share": 10.4,
+      "viewers": 12.580004
+    },
+    {
+      "chan": "La1",
+      "prog": "EL PERRO ANDALUZ BY MANU SANCHEZ <MIGUEL ANGEL REVILLA>",
+      "share": 15.2,
+      "viewers": 9.240006
+    },
+    {
+      "chan": "La Sexta",
+      "prog": "EL INTERMEDIO",
+      "share": 5.8,
+      "viewers": 6.980009
+    },
+    {
+      "chan": "La2",
+      "prog": "CIFRAS Y LETRAS",
+      "share": 4.7,
+      "viewers": 0.574
+    }
+  ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-18T01:23:21.258Z"
+  "updatedAt": "2026-12-18T08:00:33.045Z"
 }

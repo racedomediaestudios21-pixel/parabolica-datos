@@ -2,71 +2,71 @@
   "ranking": [
     {
       "name": "Temáticas de Pago",
-      "share": 16.8,
+      "share": 17.6,
       "color": "#0a3d62"
     },
     {
-      "name": "Antena 3",
-      "share": 11,
-      "color": "#3ecf8e"
-    },
-    {
       "name": "La 1",
-      "share": 9.6,
+      "share": 11.2,
       "color": "#00a8e8"
     },
     {
-      "name": "Autonómicas (FORTA)",
-      "share": 7.9,
-      "color": "#e51c23"
-    },
-    {
-      "name": "Cuatro",
-      "share": 7.2,
+      "name": "Antena 3",
+      "share": 10.2,
       "color": "#3ecf8e"
     },
     {
+      "name": "Autonómicas (FORTA)",
+      "share": 7.5,
+      "color": "#e51c23"
+    },
+    {
       "name": "Telecinco",
-      "share": 6.4,
+      "share": 7,
       "color": "#39a935"
+    },
+    {
+      "name": "Cuatro",
+      "share": 6.6,
+      "color": "#3ecf8e"
     }
   ],
-  "dataDate": null,
+  "dataDate": "2026-12-20",
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
-      "chan": "Antena3",
-      "prog": "JUEGO DE PELOTAS",
-      "share": 9.5,
-      "viewers": 9.380002
+      "chan": "La1",
+      "prog": "PELICULA DE LA SEMANA <JUMANJI:SIGUIENTE NIVEL>",
+      "share": 10.1,
+      "viewers": 10.960003
     },
     {
-      "chan": "Telecinco",
-      "prog": "CINE 5 ESTRELLAS <CUALQUIERA MENOS TU>",
-      "share": 8.6,
-      "viewers": 8.360004
-    },
-    {
-      "chan": "Antena3",
-      "prog": "JUEGO DE PELOTAS",
-      "share": 8.5,
-      "viewers": 5.510006
+      "chan": "La Sexta",
+      "prog": "SALVADOS <PASAPALABRA(MAS ALLA DE EL BOTE)>",
+      "share": 5.7,
+      "viewers": 7.180005
     },
     {
       "chan": "Cuatro",
-      "prog": "LO SABE NO LO SABE",
-      "share": 4.5,
-      "viewers": 4.720008
+      "prog": "CUARTO MILENIO",
+      "share": 5.7,
+      "viewers": 6.340007
     },
     {
-      "chan": "La2",
-      "prog": "32 PREMIOS FORQUE",
-      "share": 3.5,
-      "viewers": 35.60001
+      "chan": "TV3",
+      "prog": "TELENOTICIES VESPRE",
+      "share": 21.8,
+      "viewers": 4.060009
+    },
+    {
+      "chan": "La Sexta",
+      "prog": "SALVADOS <LOS REYES DE EL MOJON>",
+      "share": 3.8,
+      "viewers": 0.39
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-21T05:16:41.464Z"
+  "updatedAt": "2026-12-21T14:54:42.121Z"
 }

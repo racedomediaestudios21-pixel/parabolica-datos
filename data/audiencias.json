@@ -1,77 +1,77 @@
 {
   "ranking": [
     {
-      "name": "La 1",
-      "share": 16.7,
-      "color": "#00a8e8"
-    },
-    {
       "name": "Antena 3",
-      "share": 12.6,
+      "share": 13,
       "color": "#3ecf8e"
     },
     {
       "name": "Temáticas de Pago",
-      "share": 10.4,
+      "share": 11.8,
       "color": "#0a3d62"
     },
     {
+      "name": "La 1",
+      "share": 11.5,
+      "color": "#00a8e8"
+    },
+    {
       "name": "Autonómicas (FORTA)",
-      "share": 9.6,
+      "share": 9.3,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 7.6,
+      "share": 7.5,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 5.9,
+      "share": 6.5,
       "color": "#3ecf8e"
     },
     {
       "name": "La 2",
-      "share": 3.2,
+      "share": 3.5,
       "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-22",
+  "dataDate": null,
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
       "chan": "Antena3",
-      "prog": "EL HORMIGUERO <DEVA CASSEL>",
-      "share": 13,
-      "viewers": 15.120002
+      "prog": "EL HORMIGUERO <CRISTINA PEDROCHE>",
+      "share": 13.5,
+      "viewers": 14.970002
     },
     {
       "chan": "Cuatro",
       "prog": "HORIZONTE",
-      "share": 9.5,
-      "viewers": 11.120004
+      "share": 9.9,
+      "viewers": 11.040004
     },
     {
-      "chan": "Telecinco",
-      "prog": "FIRST DATES",
-      "share": 7.8,
-      "viewers": 9.160006
-    },
-    {
-      "chan": "La Sexta",
-      "prog": "EL INTERMEDIO",
-      "share": 6.5,
-      "viewers": 7.710008
+      "chan": "Antena3",
+      "prog": "EL PELICULON <COMO DIOS MANDA>",
+      "share": 11.7,
+      "viewers": 7.350006
     },
     {
       "chan": "La2",
       "prog": "CIFRAS Y LETRAS",
-      "share": 4.8,
-      "viewers": 58.70001
+      "share": 5.8,
+      "viewers": 6.560008
+    },
+    {
+      "chan": "Telecinco",
+      "prog": "MARUSIA VIENTOS DE HONOR",
+      "share": 6.9,
+      "viewers": 50.90001
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-24T01:20:05.964Z"
+  "updatedAt": "2026-12-24T08:41:15.629Z"
 }

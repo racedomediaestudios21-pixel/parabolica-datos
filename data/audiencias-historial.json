@@ -1,90 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "ranking": [
-      {
-        "name": "Temáticas de Pago",
-        "share": 16.4,
-        "color": "#0a3d62"
-      },
-      {
-        "name": "Antena 3",
-        "share": 10.8,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "La 1",
-        "share": 10.1,
-        "color": "#00a8e8"
-      },
-      {
-        "name": "Telecinco",
-        "share": 7.7,
-        "color": "#39a935"
-      },
-      {
-        "name": "Autonómicas (FORTA)",
-        "share": 7.6,
-        "color": "#e51c23"
-      },
-      {
-        "name": "Cuatro",
-        "share": 6.4,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "laSexta",
-        "share": 4.9,
-        "color": "#3ecf8e"
-      }
-    ],
-    "masVisto": {
-      "prog": "ANTENA 3 NOTICIAS 2 FIN DE SEMANA",
-      "chan": "Antena3",
-      "time": "20:59",
-      "viewers": 1789000,
-      "share": 14.2
-    },
-    "minutoOro": null,
-    "prime": [
-      {
-        "chan": "La1",
-        "prog": "PELICULA DE LA SEMANA <EL ESTRANGULADOR DE BOSTON(2023)>",
-        "share": 11.2,
-        "viewers": 12.350002
-      },
-      {
-        "chan": "Antena3",
-        "prog": "EL SECRETO",
-        "share": 12,
-        "viewers": 9.860004
-      },
-      {
-        "chan": "Cuatro",
-        "prog": "CUARTO MILENIO",
-        "share": 6.6,
-        "viewers": 7.270006
-      },
-      {
-        "chan": "TV3",
-        "prog": "TELENOTICIES VESPRE",
-        "share": 22.9,
-        "viewers": 4.220008
-      },
-      {
-        "chan": "La Sexta",
-        "prog": "SALVADOS <ELVIRA>",
-        "share": 4,
-        "viewers": 38.80001
-      }
-    ],
-    "consumoMin": 178,
-    "espectadoresTotales": {
-      "viewers": 27990000,
-      "percent": 58.8
-    }
-  },
-  {
     "date": "2026-11-23",
     "ranking": [
       {
@@ -2322,6 +2237,82 @@
   },
   {
     "date": "2026-12-23",
+    "ranking": [
+      {
+        "name": "Antena 3",
+        "share": 13,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "Temáticas de Pago",
+        "share": 11.8,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "La 1",
+        "share": 11.5,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 9.3,
+        "color": "#e51c23"
+      },
+      {
+        "name": "Telecinco",
+        "share": 7.5,
+        "color": "#39a935"
+      },
+      {
+        "name": "Cuatro",
+        "share": 6.5,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 2",
+        "share": 3.5,
+        "color": "#ff7a00"
+      }
+    ],
+    "masVisto": null,
+    "minutoOro": null,
+    "prime": [
+      {
+        "chan": "Antena3",
+        "prog": "EL HORMIGUERO <CRISTINA PEDROCHE>",
+        "share": 13.5,
+        "viewers": 14.970002
+      },
+      {
+        "chan": "Cuatro",
+        "prog": "HORIZONTE",
+        "share": 9.9,
+        "viewers": 11.040004
+      },
+      {
+        "chan": "Antena3",
+        "prog": "EL PELICULON <COMO DIOS MANDA>",
+        "share": 11.7,
+        "viewers": 7.350006
+      },
+      {
+        "chan": "La2",
+        "prog": "CIFRAS Y LETRAS",
+        "share": 5.8,
+        "viewers": 6.560008
+      },
+      {
+        "chan": "Telecinco",
+        "prog": "MARUSIA VIENTOS DE HONOR",
+        "share": 6.9,
+        "viewers": 50.90001
+      }
+    ],
+    "consumoMin": null,
+    "espectadoresTotales": null
+  },
+  {
+    "date": "2026-12-24",
     "ranking": [
       {
         "name": "Antena 3",

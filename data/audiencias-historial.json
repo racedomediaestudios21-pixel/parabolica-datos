@@ -2301,73 +2301,68 @@
     "date": "2026-12-25",
     "ranking": [
       {
-        "name": "Antena 3",
-        "share": 13,
-        "color": "#3ecf8e"
-      },
-      {
         "name": "Temáticas de Pago",
-        "share": 11.8,
+        "share": 14.5,
         "color": "#0a3d62"
       },
       {
         "name": "La 1",
-        "share": 11.5,
+        "share": 14,
         "color": "#00a8e8"
       },
       {
+        "name": "Antena 3",
+        "share": 9.4,
+        "color": "#3ecf8e"
+      },
+      {
         "name": "Autonómicas (FORTA)",
-        "share": 9.3,
+        "share": 7.3,
         "color": "#e51c23"
       },
       {
         "name": "Telecinco",
-        "share": 7.5,
+        "share": 6.8,
         "color": "#39a935"
       },
       {
         "name": "Cuatro",
-        "share": 6.5,
+        "share": 6.1,
         "color": "#3ecf8e"
-      },
-      {
-        "name": "La 2",
-        "share": 3.5,
-        "color": "#ff7a00"
       }
     ],
     "masVisto": null,
     "minutoOro": null,
     "prime": [
       {
-        "chan": "Antena3",
-        "prog": "EL HORMIGUERO <CRISTINA PEDROCHE>",
+        "chan": "La1",
+        "prog": "RUGE CONMIGO <MUFASA:EL REY LEON>",
         "share": 13.5,
-        "viewers": 14.970002
-      },
-      {
-        "chan": "Cuatro",
-        "prog": "HORIZONTE",
-        "share": 9.9,
-        "viewers": 11.040004
-      },
-      {
-        "chan": "Antena3",
-        "prog": "EL PELICULON <COMO DIOS MANDA>",
-        "share": 11.7,
-        "viewers": 7.350006
-      },
-      {
-        "chan": "La2",
-        "prog": "CIFRAS Y LETRAS",
-        "share": 5.8,
-        "viewers": 6.560008
+        "viewers": 13.880002
       },
       {
         "chan": "Telecinco",
-        "prog": "MARUSIA VIENTOS DE HONOR",
-        "share": 6.9,
-        "viewers": 50.90001
+        "prog": "FIRST DATES",
+        "share": 8.1,
+        "viewers": 8.750004
+      },
+      {
+        "chan": "TRECE",
+        "prog": "CLINT EASTWOOD <LA MUERTE TENIA UN PRECIO>",
+        "share": 5.8,
+        "viewers": 5.760006
+      },
+      {
+        "chan": "Telecinco",
+        "prog": "¡DE VIERNES!",
+        "share": 8.1,
+        "viewers": 5.360008
+      },
+      {
+        "chan": "La Sexta",
+        "prog": "LASEXTA COLUMNA <LORCA,EL POETA QUE GANO LA GUERRA>",
+        "share": 4.3,
+        "viewers": 47.40001
       }
     ],
     "consumoMin": null,

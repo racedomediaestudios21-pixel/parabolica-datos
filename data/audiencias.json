@@ -2,71 +2,70 @@
   "ranking": [
     {
       "name": "Temáticas de Pago",
-      "share": 14.5,
+      "share": 14.2,
       "color": "#0a3d62"
     },
     {
       "name": "La 1",
-      "share": 14,
+      "share": 12.1,
       "color": "#00a8e8"
     },
     {
       "name": "Antena 3",
-      "share": 9.4,
+      "share": 10.9,
       "color": "#3ecf8e"
     },
     {
       "name": "Autonómicas (FORTA)",
-      "share": 7.3,
+      "share": 8.2,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 6.8,
+      "share": 6.7,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 6.1,
+      "share": 6.2,
       "color": "#3ecf8e"
+    },
+    {
+      "name": "La 2",
+      "share": 4.3,
+      "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-25",
+  "dataDate": null,
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
       "chan": "La1",
-      "prog": "RUGE CONMIGO <MUFASA:EL REY LEON>",
-      "share": 13.5,
-      "viewers": 13.880002
+      "prog": "INFORME SEMANAL",
+      "share": 12.6,
+      "viewers": 12.940002
     },
     {
-      "chan": "Telecinco",
-      "prog": "FIRST DATES",
-      "share": 8.1,
-      "viewers": 8.750004
+      "chan": "La2",
+      "prog": "CINE <SIN PERDON>",
+      "share": 8.2,
+      "viewers": 7.650005
     },
     {
-      "chan": "TRECE",
-      "prog": "CLINT EASTWOOD <LA MUERTE TENIA UN PRECIO>",
-      "share": 5.8,
-      "viewers": 5.760006
+      "chan": "La1",
+      "prog": "HOLA Y ADIOS.SABINA",
+      "share": 9.3,
+      "viewers": 5.570007
     },
     {
-      "chan": "Telecinco",
-      "prog": "¡DE VIERNES!",
-      "share": 8.1,
-      "viewers": 5.360008
-    },
-    {
-      "chan": "La Sexta",
-      "prog": "LASEXTA COLUMNA <LORCA,EL POETA QUE GANO LA GUERRA>",
-      "share": 4.3,
-      "viewers": 47.40001
+      "chan": "Antena3",
+      "prog": "JUEGO DE PELOTAS",
+      "share": 8.5,
+      "viewers": 5.050009
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-27T07:01:01.667Z"
+  "updatedAt": "2026-12-27T14:25:13.981Z"
 }

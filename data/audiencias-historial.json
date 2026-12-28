@@ -2253,37 +2253,37 @@
     "ranking": [
       {
         "name": "Temáticas de Pago",
-        "share": 14.2,
+        "share": 15.9,
         "color": "#0a3d62"
       },
       {
         "name": "La 1",
-        "share": 12.1,
+        "share": 11.4,
         "color": "#00a8e8"
       },
       {
         "name": "Antena 3",
-        "share": 10.9,
+        "share": 10.7,
         "color": "#3ecf8e"
       },
       {
         "name": "Autonómicas (FORTA)",
-        "share": 8.2,
+        "share": 7.6,
         "color": "#e51c23"
       },
       {
         "name": "Telecinco",
-        "share": 6.7,
+        "share": 6.9,
         "color": "#39a935"
       },
       {
         "name": "Cuatro",
-        "share": 6.2,
+        "share": 6.1,
         "color": "#3ecf8e"
       },
       {
         "name": "La 2",
-        "share": 4.3,
+        "share": 2.9,
         "color": "#ff7a00"
       }
     ],
@@ -2291,28 +2291,34 @@
     "minutoOro": null,
     "prime": [
       {
-        "chan": "La1",
-        "prog": "INFORME SEMANAL",
-        "share": 12.6,
-        "viewers": 12.940002
+        "chan": "Antena3",
+        "prog": "EL SECRETO",
+        "share": 10.3,
+        "viewers": 8.300002
+      },
+      {
+        "chan": "Cuatro",
+        "prog": "CUARTO MILENIO",
+        "share": 5.1,
+        "viewers": 5.220005
+      },
+      {
+        "chan": "La Sexta",
+        "prog": "EL TAQUILLAZO <BATMAN V SUPERMAN:EL AMANECER DE LA JUSTICIA>",
+        "share": 4.6,
+        "viewers": 4.080007
       },
       {
         "chan": "La2",
-        "prog": "CINE <SIN PERDON>",
-        "share": 8.2,
-        "viewers": 7.650005
+        "prog": "IMPRESCINDIBLES",
+        "share": 3.3,
+        "viewers": 3.770009
       },
       {
-        "chan": "La1",
-        "prog": "HOLA Y ADIOS.SABINA",
-        "share": 9.3,
-        "viewers": 5.570007
-      },
-      {
-        "chan": "Antena3",
-        "prog": "JUEGO DE PELOTAS",
-        "share": 8.5,
-        "viewers": 5.050009
+        "chan": "FDF",
+        "prog": "CINE <PERFECTOS DESCONOCIDOS(2017)>",
+        "share": 3.1,
+        "viewers": 0.276
       }
     ],
     "consumoMin": null,

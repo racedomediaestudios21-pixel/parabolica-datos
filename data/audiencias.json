@@ -1,77 +1,77 @@
 {
   "ranking": [
     {
-      "name": "Temáticas de Pago",
-      "share": 15.9,
-      "color": "#0a3d62"
-    },
-    {
-      "name": "La 1",
-      "share": 11.4,
-      "color": "#00a8e8"
-    },
-    {
       "name": "Antena 3",
-      "share": 10.7,
+      "share": 12.7,
       "color": "#3ecf8e"
     },
     {
+      "name": "La 1",
+      "share": 12.4,
+      "color": "#00a8e8"
+    },
+    {
+      "name": "Temáticas de Pago",
+      "share": 12,
+      "color": "#0a3d62"
+    },
+    {
       "name": "Autonómicas (FORTA)",
-      "share": 7.6,
+      "share": 8.9,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 6.9,
+      "share": 7.8,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 6.1,
+      "share": 6.9,
       "color": "#3ecf8e"
     },
     {
       "name": "La 2",
-      "share": 2.9,
+      "share": 3.4,
       "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-27",
+  "dataDate": "2026-12-28",
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
       "chan": "Antena3",
-      "prog": "EL SECRETO",
+      "prog": "EL HORMIGUERO <JULIO IGLESIAS JR.>",
       "share": 10.3,
-      "viewers": 8.300002
+      "viewers": 11.980002
     },
     {
-      "chan": "Cuatro",
-      "prog": "CUARTO MILENIO",
-      "share": 5.1,
-      "viewers": 5.220005
+      "chan": "Telecinco",
+      "prog": "FIRST DATES",
+      "share": 7.6,
+      "viewers": 8.700004
     },
     {
-      "chan": "La Sexta",
-      "prog": "EL TAQUILLAZO <BATMAN V SUPERMAN:EL AMANECER DE LA JUSTICIA>",
-      "share": 4.6,
-      "viewers": 4.080007
+      "chan": "La1",
+      "prog": "GALA INOCENTE 2026",
+      "share": 11.3,
+      "viewers": 7.680006
     },
     {
-      "chan": "La2",
-      "prog": "IMPRESCINDIBLES",
-      "share": 3.3,
-      "viewers": 3.770009
+      "chan": "Telecinco",
+      "prog": "LA QUE SE AVECINA <UN BUSINESS ANGEL,UN HOLOCAUSTO PALOMA Y UN ZORREO EN EL RECREO>",
+      "share": 8.1,
+      "viewers": 5.690008
     },
     {
-      "chan": "FDF",
-      "prog": "CINE <PERFECTOS DESCONOCIDOS(2017)>",
-      "share": 3.1,
-      "viewers": 0.276
+      "chan": "TV3",
+      "prog": "TELENOTICIES VESPRE",
+      "share": 27.9,
+      "viewers": 47.00001
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-29T00:57:50.575Z"
+  "updatedAt": "2026-12-29T08:06:47.871Z"
 }

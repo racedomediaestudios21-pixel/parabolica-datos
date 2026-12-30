@@ -1,33 +1,33 @@
 {
   "ranking": [
     {
+      "name": "Temáticas de Pago",
+      "share": 12.5,
+      "color": "#0a3d62"
+    },
+    {
       "name": "Antena 3",
-      "share": 12.7,
+      "share": 12.5,
       "color": "#3ecf8e"
     },
     {
       "name": "La 1",
-      "share": 12.4,
+      "share": 11,
       "color": "#00a8e8"
     },
     {
-      "name": "Temáticas de Pago",
-      "share": 12,
-      "color": "#0a3d62"
-    },
-    {
       "name": "Autonómicas (FORTA)",
-      "share": 8.9,
+      "share": 9.1,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 7.8,
+      "share": 8.2,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 6.9,
+      "share": 6.3,
       "color": "#3ecf8e"
     },
     {
@@ -36,42 +36,42 @@
       "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-28",
+  "dataDate": "2026-12-29",
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
       "chan": "Antena3",
-      "prog": "EL HORMIGUERO <JULIO IGLESIAS JR.>",
-      "share": 10.3,
-      "viewers": 11.980002
+      "prog": "EL HORMIGUERO 21 AÑOS JUNTOS <PEPE NAVARRO Y FLORENTINO FERNANDEZ>",
+      "share": 10.4,
+      "viewers": 11.720002
     },
     {
       "chan": "Telecinco",
       "prog": "FIRST DATES",
-      "share": 7.6,
-      "viewers": 8.700004
+      "share": 9.4,
+      "viewers": 10.480004
     },
     {
-      "chan": "La1",
-      "prog": "GALA INOCENTE 2026",
-      "share": 11.3,
-      "viewers": 7.680006
+      "chan": "Antena3",
+      "prog": "EN TIERRA LEJANA",
+      "share": 11.2,
+      "viewers": 8.270006
     },
     {
       "chan": "Telecinco",
-      "prog": "LA QUE SE AVECINA <UN BUSINESS ANGEL,UN HOLOCAUSTO PALOMA Y UN ZORREO EN EL RECREO>",
-      "share": 8.1,
-      "viewers": 5.690008
+      "prog": "GH VIP",
+      "share": 11.1,
+      "viewers": 6.690008
     },
     {
-      "chan": "TV3",
-      "prog": "TELENOTICIES VESPRE",
-      "share": 27.9,
-      "viewers": 47.00001
+      "chan": "La2",
+      "prog": "CIFRAS Y LETRAS",
+      "share": 5.5,
+      "viewers": 61.50001
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-30T05:59:06.749Z"
+  "updatedAt": "2026-12-30T14:01:53.436Z"
 }

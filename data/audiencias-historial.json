@@ -1,89 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "ranking": [
-      {
-        "name": "Antena 3",
-        "share": 13,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "La 1",
-        "share": 12.5,
-        "color": "#00a8e8"
-      },
-      {
-        "name": "Temáticas de Pago",
-        "share": 10.8,
-        "color": "#0a3d62"
-      },
-      {
-        "name": "Telecinco",
-        "share": 9,
-        "color": "#39a935"
-      },
-      {
-        "name": "Autonómicas (FORTA)",
-        "share": 8,
-        "color": "#e51c23"
-      },
-      {
-        "name": "Cuatro",
-        "share": 6.6,
-        "color": "#3ecf8e"
-      },
-      {
-        "name": "laSexta",
-        "share": 5.6,
-        "color": "#3ecf8e"
-      }
-    ],
-    "masVisto": {
-      "prog": "ANTENA 3 NOTICIAS 1",
-      "chan": "Antena3",
-      "time": "14:58",
-      "viewers": 1996000,
-      "share": 23.2
-    },
-    "minutoOro": {
-      "time": "21:04",
-      "chan": "Antena3",
-      "prog": "PASAPALABRA",
-      "viewers": 2391000
-    },
-    "prime": [
-      {
-        "chan": "Telecinco",
-        "prog": "FIRST DATES",
-        "share": 9.3,
-        "viewers": 10.080003
-      },
-      {
-        "chan": "Telecinco",
-        "prog": "¡DE VIERNES!",
-        "share": 13.5,
-        "viewers": 8.780006
-      },
-      {
-        "chan": "La2",
-        "prog": "CIFRAS Y LETRAS",
-        "share": 4.8,
-        "viewers": 5.310008
-      },
-      {
-        "chan": "La Sexta",
-        "prog": "LASEXTA _XPLICA/.",
-        "share": 4.9,
-        "viewers": 0.396
-      }
-    ],
-    "consumoMin": 157,
-    "espectadoresTotales": {
-      "viewers": 26491000,
-      "percent": 55.7
-    }
-  },
-  {
     "date": "2026-11-28",
     "ranking": [
       {
@@ -2311,6 +2227,82 @@
         "prog": "TELENOTICIES VESPRE",
         "share": 27.9,
         "viewers": 47.00001
+      }
+    ],
+    "consumoMin": null,
+    "espectadoresTotales": null
+  },
+  {
+    "date": "2026-12-29",
+    "ranking": [
+      {
+        "name": "Temáticas de Pago",
+        "share": 12.5,
+        "color": "#0a3d62"
+      },
+      {
+        "name": "Antena 3",
+        "share": 12.5,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 1",
+        "share": 11,
+        "color": "#00a8e8"
+      },
+      {
+        "name": "Autonómicas (FORTA)",
+        "share": 9.1,
+        "color": "#e51c23"
+      },
+      {
+        "name": "Telecinco",
+        "share": 8.2,
+        "color": "#39a935"
+      },
+      {
+        "name": "Cuatro",
+        "share": 6.3,
+        "color": "#3ecf8e"
+      },
+      {
+        "name": "La 2",
+        "share": 3.4,
+        "color": "#ff7a00"
+      }
+    ],
+    "masVisto": null,
+    "minutoOro": null,
+    "prime": [
+      {
+        "chan": "Antena3",
+        "prog": "EL HORMIGUERO 21 AÑOS JUNTOS <PEPE NAVARRO Y FLORENTINO FERNANDEZ>",
+        "share": 10.4,
+        "viewers": 11.720002
+      },
+      {
+        "chan": "Telecinco",
+        "prog": "FIRST DATES",
+        "share": 9.4,
+        "viewers": 10.480004
+      },
+      {
+        "chan": "Antena3",
+        "prog": "EN TIERRA LEJANA",
+        "share": 11.2,
+        "viewers": 8.270006
+      },
+      {
+        "chan": "Telecinco",
+        "prog": "GH VIP",
+        "share": 11.1,
+        "viewers": 6.690008
+      },
+      {
+        "chan": "La2",
+        "prog": "CIFRAS Y LETRAS",
+        "share": 5.5,
+        "viewers": 61.50001
       }
     ],
     "consumoMin": null,

@@ -2,7 +2,7 @@
   "ranking": [
     {
       "name": "Temáticas de Pago",
-      "share": 12.5,
+      "share": 13,
       "color": "#0a3d62"
     },
     {
@@ -12,66 +12,55 @@
     },
     {
       "name": "La 1",
-      "share": 11,
+      "share": 11.5,
       "color": "#00a8e8"
     },
     {
       "name": "Autonómicas (FORTA)",
-      "share": 9.1,
+      "share": 8.3,
       "color": "#e51c23"
     },
     {
       "name": "Telecinco",
-      "share": 8.2,
+      "share": 8,
       "color": "#39a935"
     },
     {
       "name": "Cuatro",
-      "share": 6.3,
+      "share": 6.6,
       "color": "#3ecf8e"
-    },
-    {
-      "name": "La 2",
-      "share": 3.4,
-      "color": "#ff7a00"
     }
   ],
-  "dataDate": "2026-12-29",
+  "dataDate": null,
   "masVisto": null,
   "minutoOro": null,
   "prime": [
     {
       "chan": "Antena3",
-      "prog": "EL HORMIGUERO 21 AÑOS JUNTOS <PEPE NAVARRO Y FLORENTINO FERNANDEZ>",
-      "share": 10.4,
-      "viewers": 11.720002
+      "prog": "EL HORMIGUERO 21 AÑOS JUNTOS <KIKO RIVERA>",
+      "share": 11.2,
+      "viewers": 12.350002
     },
     {
       "chan": "Telecinco",
       "prog": "FIRST DATES",
-      "share": 9.4,
-      "viewers": 10.480004
-    },
-    {
-      "chan": "Antena3",
-      "prog": "EN TIERRA LEJANA",
-      "share": 11.2,
-      "viewers": 8.270006
+      "share": 8.6,
+      "viewers": 9.500005
     },
     {
       "chan": "Telecinco",
-      "prog": "GH VIP",
-      "share": 11.1,
-      "viewers": 6.690008
+      "prog": "MARUSIA VIENTOS DE HONOR",
+      "share": 8.7,
+      "viewers": 6.420007
     },
     {
       "chan": "La2",
       "prog": "CIFRAS Y LETRAS",
-      "share": 5.5,
-      "viewers": 61.50001
+      "share": 5.3,
+      "viewers": 5.940009
     }
   ],
   "consumoMin": null,
   "espectadoresTotales": null,
-  "updatedAt": "2026-12-31T01:37:12.358Z"
+  "updatedAt": "2026-12-31T09:14:52.196Z"
 }

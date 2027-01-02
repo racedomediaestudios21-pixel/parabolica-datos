@@ -2195,62 +2195,73 @@
     "date": "2027-01-01",
     "ranking": [
       {
+        "name": "La 1",
+        "share": 15.1,
+        "color": "#00a8e8"
+      },
+      {
         "name": "Temáticas de Pago",
-        "share": 13,
+        "share": 14.4,
         "color": "#0a3d62"
       },
       {
         "name": "Antena 3",
-        "share": 12.5,
+        "share": 10.1,
         "color": "#3ecf8e"
       },
       {
-        "name": "La 1",
-        "share": 11.5,
-        "color": "#00a8e8"
-      },
-      {
         "name": "Autonómicas (FORTA)",
-        "share": 8.3,
+        "share": 8.4,
         "color": "#e51c23"
       },
       {
         "name": "Telecinco",
-        "share": 8,
+        "share": 7,
         "color": "#39a935"
       },
       {
         "name": "Cuatro",
-        "share": 6.6,
+        "share": 5.7,
         "color": "#3ecf8e"
+      },
+      {
+        "name": "La 2",
+        "share": 3.3,
+        "color": "#ff7a00"
       }
     ],
     "masVisto": null,
     "minutoOro": null,
     "prime": [
       {
-        "chan": "Antena3",
-        "prog": "EL HORMIGUERO 21 AÑOS JUNTOS <KIKO RIVERA>",
-        "share": 11.2,
-        "viewers": 12.350002
+        "chan": "La1",
+        "prog": "INDIANAMANIA <INDIANA JONES Y EL DIAL DEL DESTINO>",
+        "share": 13.8,
+        "viewers": 13.860002
       },
       {
         "chan": "Telecinco",
-        "prog": "FIRST DATES",
-        "share": 8.6,
-        "viewers": 9.500005
-      },
-      {
-        "chan": "Telecinco",
-        "prog": "MARUSIA VIENTOS DE HONOR",
+        "prog": "¡DE VIERNES!",
         "share": 8.7,
-        "viewers": 6.420007
+        "viewers": 7.140004
+      },
+      {
+        "chan": "Cuatro",
+        "prog": "EL BLOCKBUSTER <EL ULTIMO ENCARGO>",
+        "share": 5.6,
+        "viewers": 5.860006
       },
       {
         "chan": "La2",
-        "prog": "CIFRAS Y LETRAS",
-        "share": 5.3,
-        "viewers": 5.940009
+        "prog": "CIFRAS Y LETRAS.NAVIDAD",
+        "share": 4.4,
+        "viewers": 4.790008
+      },
+      {
+        "chan": "TV3",
+        "prog": "TELENOTICIES VESPRE",
+        "share": 27.4,
+        "viewers": 46.10001
       }
     ],
     "consumoMin": null,
